@@ -5406,5 +5406,47 @@
     "source_name": "YC News / PharmaTech Journal",
     "source_url": "https://medichain.ai/launch-2026-12-04",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-05",
+    "company": "Meta",
+    "category": "metaverse-ai, spatial-computing, b2b-saas, edge-ai, neural-interfaces, ai-agents, cloud-infrastructure-shifts",
+    "problem": "محدودیت‌های رابط‌های کاربری سنتی (صفحه کلید و نمایشگرهای دوبعدی) در تعامل سریع و مؤثر با محیط‌های ترکیبی و فضایی.",
+    "hypothesis": "ترکیب مدل‌های زبانی بزرگ سبک‌وزن در لبه با سخت‌زارهای عصبی می‌تواند تعاملات فضایی را به شدت بهبود بخشد.",
+    "experiment_or_action": "توسعه و عرضه پلتفرم ابری B2B به نام \"Meta Spatial Neural AI\" برای توسعه‌دهندگان جهت ساخت برنامه‌های مبتنی بر عینک‌های هوشمند.",
+    "metric_tracked": "نرخ تعامل کاربران، دقت تشخیص فرامین عصبی-حرکتی و رشد درآمد توسعه‌دهندگان بستر SaaS.",
+    "decision_outcome": "توسعه‌دهندگان اولیه موفق به کاهش ۶۰ درصدی تاخیر در پاسخگویی فرامین فضایی شدند.",
+    "core_lesson": "پلتفرم‌سازی برای فناوری‌های نوظهور لبه (Edge) و عینک‌های هوشمند، چسبندگی پلتفرم SaaS شما را تضمین کرده و اکوسیستم توسعه‌دهندگان اختصاصی شکل می‌دهد.",
+    "source_name": "Meta AI Research",
+    "source_url": "https://ai.meta.com/blog/spatial-neural-ai-2026-12-05",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-05",
+    "company": "Airbnb",
+    "category": "hospitality-ai, concierge-ai, pricing-model-change, operational-efficiency-ai, b2b-saas, new-revenue-streams, ai-integration",
+    "problem": "نیاز مسافران به سفرهای کاملاً شخصی‌سازی‌شده و نبود انعطاف در بسته‌های اقامتی و گردشگری سنتی.",
+    "hypothesis": "استفاده از عامل‌های هوش مصنوعی چندوجهی برای طراحی لحظه‌ای و خودکار کل سفر (اقامت، تجربیات محلی و ترانسفر).",
+    "experiment_or_action": "راه‌اندازی سرویس ابری \"Airbnb InfiniteConcierge AI\" و تغییر مدل قیمت‌گذاری به کمیسیون مبتنی بر ارزش افزوده خدمات هوشمند.",
+    "metric_tracked": "افزایش ارزش سبد خرید مسافر، نرخ بازگشت مشتری و رضایت میزبانان.",
+    "decision_outcome": "افزایش ۲۸ درصدی در میانگین ارزش کل رزروها و بهبود چشمگیر رضایت کاربران نهایی.",
+    "core_lesson": "گسترش خدمات از یک محصول منفرد به اکوسیستم جامع مبتنی بر عامل‌های هوش مصنوعی، ارزش طول عمر مشتری (LTV) را به شدت افزایش می‌دهد.",
+    "source_name": "Airbnb Newsroom",
+    "source_url": "https://news.airbnb.com/infinite-concierge-ai-2026-12-05",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-05",
+    "company": "YC Startup (GridScale AI)",
+    "category": "yc-startup, energy-tech-ai, smart-grid, predictive-analytics-ai, b2b-saas, operational-efficiency-ai, cloud-infrastructure-shifts",
+    "problem": "ناپایداری شبکه‌های توزیع برق شهری به دلیل رشد سریع دیتاسنترهای هوش مصنوعی و خودروهای الکتریکی.",
+    "hypothesis": "طراحی یک SaaS پیش‌بینانه مبتنی بر هوش مصنوعی برای مدیریت بار توزیع انرژی محلی به صورت بلادرنگ.",
+    "experiment_or_action": "عرضه پلتفرم \"GridScale Pulse\" برای شرکت‌های توزیع برق جهت تعادل‌بخشی خودکار به شبکه با استفاده از پیش‌بینی‌های بار مصرفی.",
+    "metric_tracked": "کاهش قطعی‌های شبکه، بهینه‌سازی مصرف انرژی و سرعت قراردادهای B2G.",
+    "decision_outcome": "کاهش ۱۵ درصدی اتلاف انرژی در شبکه‌های آزمایشی شهری و عقد قرارداد با سه کلان‌شهر.",
+    "core_lesson": "تولید زیرساخت‌های نرم‌افزاری برای حل بحران‌های زیرساختی کلان راه میانبری برای جذب سرمایه و عقد قراردادهای کلان دولتی است.",
+    "source_name": "YC News / EnergyTech",
+    "source_url": "https://gridscale.ai/launch-2026-12-05",
+    "source_quality_stars": 5
   }
 ]

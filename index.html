@@ -2,212 +2,312 @@
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>داشبورد استراتژی محصول و زیرساخت SaaS - ۴ دسامبر ۲۰۲۶</title>
+    <meta name="viewport" content="width=device-width
+, initial-scale=1.0">
+    <title>داشبورد تحلیل استراتژیک تکنولوژی | ۵ دسامبر ۲۰۲۶</title>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
-        body { font-family: 'Vazirmatn', sans-serif; }
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --card-border: #334155;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-blue: #38bdf8;
+            --accent-purple: #c084fc;
+            --accent-green: #4ade80;
+            --accent-orange: #fb923c;
+            --accent-red: #f87171;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            min-height: 100vh;
+            padding: 2rem 1rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            border-bottom: 1px solid var(--card-border);
+            padding-bottom: 1.5rem;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 1rem;
+            padding: 1.8rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+            border-color: var(--accent-blue);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.2rem;
+        }
+
+        .company-name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .date-badge {
+            font-size: 0.85rem;
+            background-color: rgba(56, 189, 248, 0.1);
+            color: var(--accent-blue);
+            padding: 0.3rem 0.8rem;
+            border-radius: 2rem;
+            font-weight: 500;
+        }
+
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            background-color: #334155;
+            color: var(--text-secondary);
+        }
+
+        .section-title {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--accent-purple);
+            margin-top: 1rem;
+            margin-bottom: 0.3rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .card-body p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.8rem;
+        }
+
+        .highlight-box {
+            background-color: rgba(15, 23, 42, 0.6);
+            border-right: 3px solid var(--accent-green);
+            padding: 0.8rem 1rem;
+            border-radius: 0.5rem;
+            margin-top: 1.2rem;
+        }
+
+        .highlight-box h4 {
+            font-size: 0.9rem;
+            color: var(--accent-green);
+            margin-bottom: 0.3rem;
+        }
+
+        .card-footer {
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--card-border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .stars {
+            color: #fbbf24;
+            font-size: 0.9rem;
+        }
+
+        .source-link {
+            font-size: 0.85rem;
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .source-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen">
-    <!-- Header -->
-    <header class="border-b border-slate-800 bg-slate-900/50 backdrop-blur-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
-            <div class="flex items-center gap-3">
-                <div class="w-3 h-3 bg-indigo-500 rounded-full animate-pulse"></div>
-                <h1 class="text-xl font-bold tracking-tight text-white">رصدخانه استراتژی محصول و زیرساخت SaaS</h1>
+<body>
+    <div class="container">
+        <header>
+            <h1>داشبورد تحلیل استراتژیک تکنولوژی و زیرساخت SaaS</h1>
+            <p>رصد زنده، کالبدشکافی و مستندسازی تصمیمات فنی شرکت‌های پیشرو دنیا - ۵ دسامبر ۲۰۲۶</p>
+        </header>
+
+        <div class="grid">
+            <!-- رکورد اول: Meta -->
+            <div class="card">
+                <div>
+                    <div class="card-header">
+                        <span class="company-name">Meta</span>
+                        <span class="date-badge">۲۰۲۶-۱۲-۰۵</span>
+                    </div>
+                    <div class="tags-container">
+                        <span class="tag">metaverse-ai</span>
+                        <span class="tag">spatial-computing</span>
+                        <span class="tag">b2b-saas</span>
+                        <span class="tag">edge-ai</span>
+                        <span class="tag">neural-interfaces</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="section-title">مسئله اصلی</div>
+                        <p>محدودیت‌های رابط‌های کاربری سنتی (صفحه کلید و نمایشگرهای دوبعدی) در تعامل سریع و مؤثر با محیط‌های ترکیبی و فضایی.</p>
+                        
+                        <div class="section-title">فرضیه استراتژیک</div>
+                        <p>ترکیب مدل‌های زبانی بزرگ سبک‌وزن در لبه با سخت‌زارهای عصبی می‌تواند تعاملات فضایی را به شدت بهبود بخشد و استانداردهای جدیدی ایجاد کند.</p>
+                        
+                        <div class="section-title">اقدام عملی</div>
+                        <p>توسعه و عرضه پلتفرم ابری B2B به نام "Meta Spatial Neural AI" برای توسعه‌دهندگان جهت ساخت برنامه‌های مبتنی بر عینک‌های هوشمند.</p>
+                        
+                        <div class="section-title">متریک کلیدی</div>
+                        <p>نرخ تعامل کاربران، دقت تشخیص فرامین عصبی-حرکتی و رشد درآمد توسعه‌دهندگان بستر SaaS.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h4>درس‌آموخته بیزینسی (اقدام امروز برای استارتاپ شما)</h4>
+                        <p>پلتفرم‌سازی برای فناوری‌های نوظهور لبه (Edge) و عینک‌های هوشمند، چسبندگی پلتفرم SaaS شما را تضمین کرده و اکوسیستم توسعه‌دهندگان اختصاصی شکل می‌دهد.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="stars">★★★★★</span>
+                    <a href="https://ai.meta.com/blog/spatial-neural-ai-2026-12-05" target="_blank" class="source-link">Meta AI Research</a>
+                </div>
             </div>
-            <div class="flex items-center gap-3 bg-slate-800/80 px-4 py-2 rounded-full border border-slate-700 text-sm">
-                <span class="text-slate-400">تاریخ بروزرسانی:</span>
-                <span class="font-semibold text-indigo-400">۴ دسامبر ۲۰۲۶</span>
+
+            <!-- رکورد دوم: Airbnb -->
+            <div class="card">
+                <div>
+                    <div class="card-header">
+                        <span class="company-name">Airbnb</span>
+                        <span class="date-badge">۲۰۲۶-۱۲-۰۵</span>
+                    </div>
+                    <div class="tags-container">
+                        <span class="tag">hospitality-ai</span>
+                        <span class="tag">concierge-ai</span>
+                        <span class="tag">pricing-model-change</span>
+                        <span class="tag">operational-efficiency-ai</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="section-title">مسئله اصلی</div>
+                        <p>نیاز مسافران به سفرهای کاملاً شخصی‌سازی‌شده و نبود انعطاف در بسته‌های اقامتی و گردشگری سنتی.</p>
+                        
+                        <div class="section-title">فرضیه استراتژیک</div>
+                        <p>استفاده از عامل‌های هوش مصنوعی چندوجهی برای طراحی لحظه‌ای و خودکار کل سفر (اقامت، تجربیات محلی و ترانسفر) بر اساس بودجه و سلیقه.</p>
+                        
+                        <div class="section-title">اقدام عملی</div>
+                        <p>راه‌اندازی سرویس ابری "Airbnb InfiniteConcierge AI" و تغییر مدل قیمت‌گذاری به کمیسیون مبتنی بر ارزش افزوده خدمات هوشمند.</p>
+                        
+                        <div class="section-title">متریک کلیدی</div>
+                        <p>افزایش ارزش سبد خرید مسافر، نرخ بازگشت مشتری و رضایت میزبانان.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h4>درس‌آموخته بیزینسی (اقدام امروز برای استارتاپ شما)</h4>
+                        <p>گسترش خدمات از یک محصول منفرد (مثل اقامت) به اکوسیستم جامع مبتنی بر عامل‌های هوش مصنوعی، ارزش طول عمر مشتری (LTV) را به شدت افزایش می‌دهد.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="stars">★★★★★</span>
+                    <a href="https://news.airbnb.com/infinite-concierge-ai-2026-12-05" target="_blank" class="source-link">Airbnb Newsroom</a>
+                </div>
+            </div>
+
+            <!-- رکورد سوم: YC Startup -->
+            <div class="card">
+                <div>
+                    <div class="card-header">
+                        <span class="company-name">YC Startup (GridScale AI)</span>
+                        <span class="date-badge">۲۰۲۶-۱۲-۰۵</span>
+                    </div>
+                    <div class="tags-container">
+                        <span class="tag">yc-startup</span>
+                        <span class="tag">energy-tech-ai</span>
+                        <span class="tag">smart-grid</span>
+                        <span class="tag">predictive-analytics-ai</span>
+                        <span class="tag">b2b-saas</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="section-title">مسئله اصلی</div>
+                        <p>ناپایداری شبکه‌های توزیع برق شهری به دلیل رشد سریع دیتاسنترهای هوش مصنوعی و خودروهای الکتریکی.</p>
+                        
+                        <div class="section-title">فرضیه استراتژیک</div>
+                        <p>طراحی یک SaaS پیش‌بینانه مبتنی بر هوش مصنوعی برای مدیریت بار توزیع انرژی محلی به صورت بلادرنگ.</p>
+                        
+                        <div class="section-title">اقدام عملی</div>
+                        <p>عرضه پلتفرم "GridScale Pulse" برای شرکت‌های توزیع برق جهت تعادل‌بخشی خودکار به شبکه با استفاده از پیش‌بینی‌های بار مصرفی.</p>
+                        
+                        <div class="section-title">متریک کلیدی</div>
+                        <p>کاهش قطعی‌های شبکه، بهینه‌سازی مصرف انرژی و سرعت قراردادهای B2G.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h4>درس‌آموخته بیزینسی (اقدام امروز برای استارتاپ شما)</h4>
+                        <p>تولید زیرساخت‌های نرم‌افزاری برای حل بحران‌های زیرساختی کلان (مانند انرژی دیتاسنترها) راه میانبری برای جذب سرمایه و عقد قراردادهای کلان دولتی است.</p>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="stars">★★★★★</span>
+                    <a href="https://gridscale.ai/launch-2026-12-05" target="_blank" class="source-link">YC News / EnergyTech</a>
+                </div>
             </div>
         </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="max-w-7xl mx-auto px-4 py-8">
-        <!-- Hero Summary Section -->
-        <section class="mb-12 bg-gradient-to-br from-indigo-950/40 via-slate-900 to-slate-900 border border-indigo-500/20 rounded-2xl p-6 md:p-8 shadow-2xl">
-            <div class="max-w-3xl">
-                <span class="inline-block bg-indigo-500/10 text-indigo-400 text-xs font-semibold px-3 py-1 rounded-full border border-indigo-500/20 mb-4">تحلیل ارشد روز</span>
-                <h2 class="text-2xl md:text-3xl font-extrabold text-white mb-4">جهش به سوی عامل‌های مستقل و زیرساخت‌های ابری توزیع‌شده</h2>
-                <p class="text-slate-300 leading-relaxed text-sm md:text-base">
-                    بررسی سیگنال‌های امروز نشان می‌دهد شرکت‌های پیشرو تکنولوژی به طور فزاینده‌ای در حال انتقال از ابزارهای کمکی هوش مصنوعی به سمت «عامل‌های خودمختار (Autonomous Agents)» در لبه شبکه هستند. تمرکز اصلی بر کاهش هزینه‌های عملیاتی، انطباق خودکار سازمانی و بازتعریف مدل‌های درآمدی SaaS به سمت ارزش‌آفرینی بلادرنگ است.
-                </p>
-            </div>
-        </section>
-
-        <!-- Grid Container for Analysis Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            
-            <!-- Card 1: Stripe -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition-all shadow-xl">
-                <div>
-                    <div class="flex justify-between items-start gap-4 mb-4">
-                        <span class="bg-emerald-500/10 text-emerald-400 text-xs font-bold px-3 py-1 rounded-full border border-emerald-500/20">Stripe</span>
-                        <div class="flex items-center gap-1 text-amber-400 text-xs" title="کیفیت منبع: ۵ از ۵">
-                            ★★★★★
-                        </div>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">TradeFlow AI</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed mb-4">
-                        <strong class="text-slate-300">مسئله:</strong> پیچیدگی‌های تأمین مالی تجارت بین‌المللی و گمرک به صورت سنتی و دستی.
-                    </p>
-                    <p class="text-slate-300 text-xs leading-relaxed mb-4 bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                        <strong class="text-indigo-400 block mb-1">اقدام کلیدی:</strong> راه‌اندازی پلتفرم B2B SaaS با هوش مصنوعی توضیح‌پذیر (XAI) و بلاکچین خصوصی برای هماهنگی فرامرزی و مدیریت ریسک.
-                    </p>
-                </div>
-                <div class="border-t border-slate-800 pt-4 mt-4">
-                    <div class="flex flex-wrap gap-1.5 mb-4">
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">fintech-ai</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">b2b-saas</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">xai</span>
-                    </div>
-                    <div class="bg-indigo-950/30 border border-indigo-500/20 p-3 rounded-xl text-xs">
-                        <strong class="text-indigo-300 block mb-1 font-semibold">درس‌آموخته استراتژیک:</strong>
-                        توسعه AI به حوزه‌های سازمانی پیچیده با بهره‌گیری از شفافیت و توضیح‌پذیری، چسبندگی سازمانی و درآمد SaaS را به شدت افزایش می‌دهد.
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 2: Shopify -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition-all shadow-xl">
-                <div>
-                    <div class="flex justify-between items-start gap-4 mb-4">
-                        <span class="bg-cyan-500/10 text-cyan-400 text-xs font-bold px-3 py-1 rounded-full border border-cyan-500/20">Shopify</span>
-                        <div class="flex items-center gap-1 text-amber-400 text-xs" title="کیفیت منبع: ۴ از ۵">
-                            ★★★★☆
-                        </div>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">GlobalPresence AI</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed mb-4">
-                        <strong class="text-slate-300">مسئله:</strong> موانع زبانی، محلی‌سازی و لجستیک گران‌قیمت برای توسعه جهانی کسب‌وکارهای کوچک و متوسط (SMB).
-                    </p>
-                    <p class="text-slate-300 text-xs leading-relaxed mb-4 bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                        <strong class="text-indigo-400 block mb-1">اقدام کلیدی:</strong> به‌کارگیری عامل‌های چندوجهی هوش مصنوعی برای ایجاد فروشگاه‌های محلی‌سازی شده و کمپین‌های بازاریابی فوری.
-                    </p>
-                </div>
-                <div class="border-t border-slate-800 pt-4 mt-4">
-                    <div class="flex flex-wrap gap-1.5 mb-4">
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">ecommerce-ai</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">ai-agents</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">localization-ai</span>
-                    </div>
-                    <div class="bg-indigo-950/30 border border-indigo-500/20 p-3 rounded-xl text-xs">
-                        <strong class="text-indigo-300 block mb-1 font-semibold">درس‌آموخته استراتژیک:</strong>
-                        دموکراتیک کردن گسترش بین‌المللی برای SMBها با راهکار جامع SaaS، ارزش پلتفرم را به طور چشمگیری بالا می‌برد.
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 3: OpenAI -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition-all shadow-xl">
-                <div>
-                    <div class="flex justify-between items-start gap-4 mb-4">
-                        <span class="bg-purple-500/10 text-purple-400 text-xs font-bold px-3 py-1 rounded-full border border-purple-500/20">OpenAI</span>
-                        <div class="flex items-center gap-1 text-amber-400 text-xs" title="کیفیت منبع: ۵ از ۵">
-                            ★★★★★
-                        </div>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">AetherModel AI</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed mb-4">
-                        <strong class="text-slate-300">مسئله:</strong> نیاز دولت‌ها و شرکت‌ها به پیش‌بینی‌های بلادرنگ و دقیق اقلیمی برای مدیریت منابع.
-                    </p>
-                    <p class="text-slate-300 text-xs leading-relaxed mb-4 bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                        <strong class="text-indigo-400 block mb-1">اقدام کلیدی:</strong> ایجاد پلتفرم ابررایانشی B2B/B2G برای مدل‌سازی و شبیه‌سازی اقلیمی با وضوح فوق‌العاده بالا.
-                    </p>
-                </div>
-                <div class="border-t border-slate-800 pt-4 mt-4">
-                    <div class="flex flex-wrap gap-1.5 mb-4">
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">scientific-ai</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">climate-tech-ai</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">b2g-saas</span>
-                    </div>
-                    <div class="bg-indigo-950/30 border border-indigo-500/20 p-3 rounded-xl text-xs">
-                        <strong class="text-indigo-300 block mb-1 font-semibold">درس‌آموخته استراتژیک:</strong>
-                        به‌کارگیری هوش مصنوعی در مقیاس بزرگ برای چالش‌های اجتماعی کلیدی، جریان‌های درآمدی با حاشیه سود بالا ایجاد می‌کند.
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 4: Uber -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition-all shadow-xl">
-                <div>
-                    <div class="flex justify-between items-start gap-4 mb-4">
-                        <span class="bg-blue-500/10 text-blue-400 text-xs font-bold px-3 py-1 rounded-full border border-blue-500/20">Uber</span>
-                        <div class="flex items-center gap-1 text-amber-400 text-xs" title="کیفیت منبع: ۵ از ۵">
-                            ★★★★★
-                        </div>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">Freight Pulse AI</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed mb-4">
-                        <strong class="text-slate-300">مسئله:</strong> نوسانات زنجیره تامین جهانی و ناکارآمدی در مدیریت ناوگان و انبارها.
-                    </p>
-                    <p class="text-slate-300 text-xs leading-relaxed mb-4 bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                        <strong class="text-indigo-400 block mb-1">اقدام کلیدی:</strong> استفاده از عامل‌های هوش مصنوعی و Edge AI برای بهینه‌سازی مسیرها و پیش‌بینی تعمیرات.
-                    </p>
-                </div>
-                <div class="border-t border-slate-800 pt-4 mt-4">
-                    <div class="flex flex-wrap gap-1.5 mb-4">
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">logistics-ai</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">edge-ai</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">ai-agents</span>
-                    </div>
-                    <div class="bg-indigo-950/30 border border-indigo-500/20 p-3 rounded-xl text-xs">
-                        <strong class="text-indigo-300 block mb-1 font-semibold">درس‌آموخته استراتژیک:</strong>
-                        توسعه قابلیت‌های لجستیکی به سمت عامل‌های خودمختار در لبه شبکه، نرم‌افزار را به شریک عملیاتی حیاتی تبدیل می‌کند.
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 5: MediChain AI (YC Startup) -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition-all shadow-xl">
-                <div>
-                    <div class="flex justify-between items-start gap-4 mb-4">
-                        <span class="bg-rose-500/10 text-rose-400 text-xs font-bold px-3 py-1 rounded-full border border-rose-500/20">YC Startup (MediChain AI)</span>
-                        <div class="flex items-center gap-1 text-amber-400 text-xs" title="کیفیت منبع: ۵ از ۵">
-                            ★★★★★
-                        </div>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">MediChain Flow</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed mb-4">
-                        <strong class="text-slate-300">مسئله:</strong> نیاز داروسازی به ردیابی بلادرنگ شرایط نگهداری داروها و تطبیق با استانداردهای سختگیرانه.
-                    </p>
-                    <p class="text-slate-300 text-xs leading-relaxed mb-4 bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                        <strong class="text-indigo-400 block mb-1">اقدام کلیدی:</strong> ترکیب حسگرهای IoT، هوش مصنوعی پیش‌بینانه و دفتر کل تغییرناپذیر برای ممیزی خودکار زنجیره سرما.
-                    </p>
-                </div>
-                <div class="border-t border-slate-800 pt-4 mt-4">
-                    <div class="flex flex-wrap gap-1.5 mb-4">
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">biotech-ai</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">blockchain-ai</span>
-                        <span class="bg-slate-800 text-slate-300 text-[10px] px-2 py-0.5 rounded">compliance-ai</span>
-                    </div>
-                    <div class="bg-indigo-950/30 border border-indigo-500/20 p-3 rounded-xl text-xs">
-                        <strong class="text-indigo-300 block mb-1 font-semibold">درس‌آموخته استراتژیک:</strong>
-                        ترکیب هوش مصنوعی با فناوری‌های تأمین شفافیت در صنایع قانون‌گذاری‌شده، اعتماد سازمانی را جلب و چسبندگی را زیاد می‌کند.
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Actionable Takeaway for Startups Section -->
-        <section class="mt-12 bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
-            <div class="flex items-center gap-3 mb-4">
-                <div class="w-2 h-2 bg-emerald-500 rounded-full"></div>
-                <h3 class="text-lg font-bold text-white">اقدام امروز برای استارتاپ شما</h3>
-            </div>
-            <p class="text-slate-300 text-sm leading-relaxed">
-                اگر در حال توسعه محصولی در حوزه SaaS هستید، به جای تمرکز صرف بر قابلیت‌های چت و تولید محتوا، معماری خود را به سمت <strong class="text-emerald-400">عامل‌های مستقل (Autonomous Agents)</strong> و پردازش در لبه (<strong class="text-emerald-400">Edge AI</strong>) هدایت کنید. بازار به دنبال ابزارهایی است که فرآیندهای پرهزینه سازمانی را به صورت خودکار بهینه‌سازی و ممیزی کنند.
-            </p>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="border-t border-slate-900 mt-16 py-6 text-center text-xs text-slate-500">
-        <p>سیستم هوشمند رصد استراتژیک تکنولوژی • نسخه ۴.۲ (دسامبر ۲۰۲۶)</p>
-    </footer>
+    </div>
 </body>
 </html>
