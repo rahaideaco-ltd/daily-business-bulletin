@@ -5518,5 +5518,61 @@
     "source_name": "YC News",
     "source_url": "https://codepulse.ai/launch-2026-12-06",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-08",
+    "company": "OpenAI",
+    "category": "ai-integration",
+    "problem": "هزینه بالای استنتاج و مدیریت درخواست‌های ناهمزمانی در سیستم‌های عامل خودمختار چندعاملی بزرگ.",
+    "hypothesis": "توسعه پروتکل بهینه‌سازی توکن‌های تخصصی (Dynamic Context Caching) می‌تواند تاخیر و هزینه‌های زیرساختی را کاهش دهد.",
+    "experiment_or_action": "معرفی مکانیزم جدید کانتکست کَشینگ پویا برای کاهش تکرار پردازش توکن‌های سازمانی.",
+    "metric_tracked": "نرخ تاخیر استنتاج و هزینه کل پردازش توکن.",
+    "decision_outcome": "کاهش ۳۵ درصدی هزینه‌های سرور و افزایش سرعت پاسخگویی عامل‌ها.",
+    "core_lesson": "بهینه‌سازی لایه‌های کانتکست و کشینگ، کلید اصلی مقیاس‌پذیری سودآور سرویس‌های هوش مصنوعی است.",
+    "source_name": "OpenAI Research",
+    "source_url": "https://openai.com/index/dynamic-context-2026-12-08",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-08",
+    "company": "Stripe",
+    "category": "pricing-model-change",
+    "problem": "پیچیدگی فزاینده در حسابداری تراکنش‌های خرد و مدل‌های پرداخت ترکیبی مبتنی بر مصرف ابری و هوش مصنوعی.",
+    "hypothesis": "ارائه پلتفرم صورت‌حساب ترکیبی پیشرفته می‌تواند مدیریت درآمدهای مبتنی بر API و توکن را ساده‌تر کند.",
+    "experiment_or_action": "رونمایی از سرویس \"Stripe Hybrid Consumption Engine\" برای اتوماسیون حسابداری مصرف خرد.",
+    "metric_tracked": "حجم تراکنش‌های ترکیبی و نرخ پذیرش توسط توسعه‌دهندگان.",
+    "decision_outcome": "افزایش ۴۵ درصدی تمایل استارتاپ‌ها به پیاده‌سازی مدل‌های قیمت‌گذاری مصرفی.",
+    "core_lesson": "زیرساخت مالی انعطاف‌پذیر و سازگار با مدل‌های پردازشی جدید، عامل بقای پلتفرم‌های SaaS مدرن است.",
+    "source_name": "Stripe Press",
+    "source_url": "https://stripe.com/blog/hybrid-consumption-2026-12-08",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-08",
+    "company": "Meta",
+    "category": "cloud-infrastructure-shifts",
+    "problem": "فشار شدید مصرف انرژی و هزینه‌های بالای خنک‌سازی دیتاسنترهای پردازش هوش مصنوعی در مقیاس ابری.",
+    "hypothesis": "بازطراحی معماری سرورها بر پایه پردازنده‌های کم‌مصرف و سیستم‌های خنک‌کننده مایع، پایداری عملیاتی را تضمین می‌کند.",
+    "experiment_or_action": "پیاده‌سازی نسل جدید دیتاسنترهای هیبریدی با خنک‌سازی مایع پیشرفته.",
+    "metric_tracked": "مصرف انرژی کل و شاخص اثربخشی توان (PUE).",
+    "decision_outcome": "کاهش ۳۰ درصدی مصرف انرژی کلان‌دیتاسنترها و بهینه‌سازی بهره‌وری.",
+    "core_lesson": "بهینه‌سازی سخت‌افزاری و زیرساختی پیش‌نیاز حیاتی برای سودآوری در عصر هوش مصنوعی سنگین است.",
+    "source_name": "Meta Engineering",
+    "source_url": "https://engineering.fb.com/data-center-efficiency-2026-12-08",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-08",
+    "company": "YC Startup (NexusFlow)",
+    "category": "yc-startup",
+    "problem": "چالش همگام‌سازی و مدیریت جریان داده‌های بی‌نهایت در پلتفرم‌های اتوماسیون سازمانی مبتنی بر هوش مصنوعی.",
+    "hypothesis": "ارائه ابزار ارکستراسیون سبک با قابلیت یکپارچه‌سازی بلادرنگ پایگاه داده‌ها می‌تواند بازار هدف را گسترش دهد.",
+    "experiment_or_action": "عرضه ابزار \"NexusFlow Engine\" و ادغام آن با خطوط لوله داده‌های ابری.",
+    "metric_tracked": "میزان جذب سرمایه و رشد قراردادهای پایلوت سازمانی.",
+    "decision_outcome": "جذب سرمایه سری A به مبلغ ۱۲ میلیون دلار و امضای قرارداد با مشتریان کلیدی.",
+    "core_lesson": "حل گلوگاه‌های ارتباطی سیستم‌های توزیع‌شده هوش مصنوعی، مزیت رقابتی قدرتمندی ایجاد می‌کند.",
+    "source_name": "YC News",
+    "source_url": "https://nexusflow.ai/launch-2026-12-08",
+    "source_quality_stars": 5
   }
 ]
