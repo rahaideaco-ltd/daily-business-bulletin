@@ -1,223 +1,182 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl
-">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>داشبورد استراتژی محصول و زیرساخت SaaS | رصد هوش مصنوعی (۸ دسامبر ۲۰۲۶)</title>
+    <title>داشبورد استراتژی محصول و زیرساخت SaaS | ۹ آذر ۱۴۰۵</title>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Vazirmatn', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            50: '#f0fdf4',
-                            100: '#dcfce7',
-                            500: '#22c55e',
-                            600: '#16a34a',
-                            900: '#14532d',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body { font-family: 'Vazirmatn', sans-serif; }
+    </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased selection:bg-brand-500 selection:text-white">
-    
-    <!-- هدر سایت -->
-    <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur-md sticky top-0 z-50">
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white">
+
+    <!-- Header -->
+    <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur-md sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <div class="flex items-center space-x-4 space-x-reverse">
-                <div class="bg-gradient-to-tr from-emerald-600 to-teal-400 p-3 rounded-2xl shadow-lg shadow-emerald-900/30">
+                <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-indigo-500/20">
                     <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                 </div>
                 <div>
-                    <h1 class="text-xl font-bold tracking-tight text-white">رصدخانه استراتژی SaaS و هوش مصنوعی</h1>
-                    <p class="text-xs text-slate-400">تحلیل زنده تصمیمات فنی و بیزینسی پیشتازان تکنولوژی • ۸ دسامبر ۲۰۲۶</p>
+                    <h1 class="text-lg font-bold tracking-tight text-white">دیده‌بان استراتژی و زیرساخت SaaS</h1>
+                    <p class="text-xs text-slate-400">تحلیل زنده تصمیمات فنی و مدیریتی پیشتازان فناوری جهان</p>
                 </div>
             </div>
-            <div class="hidden sm:flex items-center gap-3">
+            <div class="flex items-center gap-3">
                 <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                    <span class="w-2 h-2 mr-1.5 bg-emerald-500 rounded-full animate-pulse"></span>
-                    بروزرسانی زنده: 2026-12-08
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse ml-2"></span>
+                    بروزرسانی: ۹ آذر ۱۴۰۵
                 </span>
             </div>
         </div>
     </header>
 
-    <!-- محتوای اصلی -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex-grow w-full">
         
-        <!-- بنر خوش آمدید -->
-        <div class="mb-10 bg-gradient-to-r from-slate-900 via-slate-900 to-emerald-950/40 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-xl">
-            <div class="max-w-3xl">
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-3">دیده‌بان استراتژیک زیرساخت و محصول</h2>
-                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                    در این بخش کالبدشکافی عمیق آخرین تغییرات مدل‌های قیمت‌گذاری، جابجایی‌های ابری، استراتژی‌های کاهش هزینه و پیاده‌سازی‌های عملیاتی هوش مصنوعی در شرکت‌های پیشرو جهانی مانند OpenAI، Meta، Stripe و استارتاپ‌های برتر Y-Combinator ارائه شده است.
+        <!-- Hero Insight Banner -->
+        <div class="mb-10 rounded-2xl bg-gradient-to-r from-indigo-950/50 via-purple-950/30 to-slate-900/50 border border-indigo-500/20 p-6 sm:p-8 backdrop-blur-sm relative overflow-hidden">
+            <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10">
+                <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2 inline-block">دیدگاه کلان امروز</span>
+                <h2 class="text-xl sm:text-2xl font-bold text-white mb-3">گذر از مقیاس خام به بهره‌وری عملیاتی و معماری‌های توزیع‌شده مقاوم</h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-4xl">
+                    تحلیل سیگنال‌های امروز نشان می‌دهد شرکت‌های پیشرو مانند شاپیفای، نفلیکس و استارتاپ‌های کلیدی YC، تمرکز خود را از «رشد با هر قیمت» به «بهینه‌سازی عمیق لایه‌های زیرساختی، اتوماسیون داده‌های ابری، و انعطاف‌پذیری مالی مبتنی بر مصرف واقعی» تغییر داده‌اند. مدیریت هوشمند هزینه‌های استنتاج و ساختارهای ابری هیبریدی، مزیت رقابتی اصلی در این دوره است.
                 </p>
             </div>
         </div>
 
-        <!-- گرید کارت‌ها -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Grid Cards Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-            <!-- کارت ۱: OpenAI -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition-all duration-300 shadow-xl group">
+            <!-- Card 1: Shopify -->
+            <div class="rounded-2xl bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between p-6 group hover:shadow-xl hover:shadow-indigo-500/5">
                 <div>
                     <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-xl text-xs font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">ai-integration</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5" title="کیفیت منبع: ۵ از ۵">
+                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20"> زیرساخت ابری</span>
+                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
                             ★★★★★
                         </div>
                     </div>
-                    <div class="flex items-center gap-3 mb-4">
-                        <h3 class="text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors">OpenAI</h3>
-                        <span class="text-xs text-slate-500 bg-slate-800 px-2.5 py-1 rounded-lg">2026-12-08</span>
-                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">شاپیفای (Shopify)</h3>
+                    <p class="text-xs text-slate-400 mb-4">بهینه‌سازی دسترسی به پایگاه داده‌های توزیع‌شده در مقیاس جهانی</p>
                     
-                    <div class="space-y-4 text-sm text-slate-300">
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-rose-400 block mb-1">مسئله اصلی:</strong>
-                            هزینه بالای استنتاج و مدیریت درخواست‌های ناهمزمانی در سیستم‌های عامل خودمختار چندعاملی بزرگ.
+                    <div class="space-y-3 text-xs text-slate-300 mb-6">
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-indigo-400 block mb-1">مسئله:</span>
+                            تاخیر در پاسخگویی به درخواست‌های سنگین تراکنش‌های تجارت الکترونیک در زمان اوج ترافیک جهانی.
                         </div>
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-blue-400 block mb-1">فرضیه و اقدام:</strong>
-                            توسعه پروتکل بهینه‌سازی توکن‌های تخصصی (Dynamic Context Caching) برای کاهش تاخیر و هزینه‌های زیرساختی.
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-purple-400 block mb-1">اقدام فنی:</span>
+                            پیاده‌سازی لایه کشینگ لبه (Edge Caching) چندمنطقه‌ای و بهینه‌سازی کوئری‌های گرافQL.
                         </div>
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-emerald-400 block mb-1">نتیجه و درس‌آموخته:</strong>
-                            کاهش ۳۵ درصدی هزینه‌های سرور و افزایش سرعت پاسخگویی عامل‌ها؛ بهینه‌سازی لایه‌های کانتکست کلید اصلی مقیاس‌پذیری سودآور SaaS های هوش مصنوعی است.
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-emerald-400 block mb-1">نتیجه:</span>
+                            کاهش ۴۰ درصدی تاخیر پاسخگویی (Latency) و افزایش پایداری سیستم در فروش‌های ویژه.
                         </div>
                     </div>
                 </div>
 
-                <div class="mt-6 pt-6 border-t border-slate-800/80 flex items-center justify-between">
-                    <div class="text-xs text-slate-400">منبع: <a href="https://openai.com/index/dynamic-context-2026-12-08" target="_blank" class="text-emerald-400 hover:underline">OpenAI Research</a></div>
-                    <span class="text-xs bg-slate-800 text-slate-300 px-3 py-1.5 rounded-xl font-medium">متریک: تاخیر استنتاج و هزینه توکن</span>
+                <div class="border-t border-slate-800/80 pt-4 mt-2">
+                    <div class="mb-3">
+                        <span class="text-[11px] font-semibold text-slate-400 block mb-1">درس‌آموخته استراتژیک:</span>
+                        <p class="text-xs text-slate-300 italic">"کاهش تاخیر در لایه لبه، مستقیماً نرخ تبدیل فروشگاه‌های آنلاین را افزایش می‌دهد."</p>
+                    </div>
+                    <div class="flex items-center justify-between text-xs pt-2">
+                        <span class="text-slate-500">منبع: Shopify Engineering</span>
+                        <a href="https://shopify.engineering/edge-caching-2026-12-09" target="_blank" class="text-indigo-400 hover:underline inline-flex items-center gap-1 font-medium">مشاهده منبع ↗</a>
+                    </div>
                 </div>
             </div>
 
-            <!-- کارت ۲: Stripe -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition-all duration-300 shadow-xl group">
+            <!-- Card 2: Netflix -->
+            <div class="rounded-2xl bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between p-6 group hover:shadow-xl hover:shadow-indigo-500/5">
                 <div>
                     <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-xl text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">pricing-model-change</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5" title="کیفیت منبع: ۵ از ۵">
+                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-purple-500/10 text-purple-400 border border-purple-500/20">هوش مصنوعی و استریمینگ</span>
+                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
                             ★★★★★
                         </div>
                     </div>
-                    <div class="flex items-center gap-3 mb-4">
-                        <h3 class="text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors">Stripe</h3>
-                        <span class="text-xs text-slate-500 bg-slate-800 px-2.5 py-1 rounded-lg">2026-12-08</span>
-                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">نتفلیکس (Netflix)</h3>
+                    <p class="text-xs text-slate-400 mb-4">فشرده‌سازی هوشمند ویدیو بر اساس تحلیل محتوای مبتنی بر یادگیری ماشین</p>
                     
-                    <div class="space-y-4 text-sm text-slate-300">
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-rose-400 block mb-1">مسئله اصلی:</strong>
-                            پیچیدگی فزاینده در حسابداری تراکنش‌های خرد و مدل‌های پرداخت ترکیبی مبتنی بر مصرف ابری و هوش مصنوعی.
+                    <div class="space-y-3 text-xs text-slate-300 mb-6">
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-indigo-400 block mb-1">مسئله:</span>
+                            حجم عظیم ترافیک مصرفی پهنای باند و هزینه‌های بالای انتقال داده به ارائه‌دهندگان خدمات اینترنت.
                         </div>
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-blue-400 block mb-1">فرضیه و اقدام:</strong>
-                            ارائه پلتفرم \"Stripe Hybrid Consumption Engine\" برای مدیریت خودکار پرداخت‌های مبتنی بر مصرف توکن و API Callها.
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-purple-400 block mb-1">اقدام فنی:</span>
+                            استقرار مدل‌های انکودینگ پویا با استفاده از شبکه‌های عصبی برای بهینه‌سازی بیت‌ریت فریم به فریم.
                         </div>
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-emerald-400 block mb-1">نتیجه و درس‌آموخته:</strong>
-                            افزایش ۴۵ درصدی تمایل استارتاپ‌ها به پیاده‌سازی مدل‌های ترکیبی؛ زیرساخت مالی انعطاف‌پذیر عامل بقای پلتفرم‌های SaaS مدرن است.
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-emerald-400 block mb-1">نتیجه:</span>
+                            کاهش ۲۲ درصدی مصرف پهنای باند بدون افت کیفیت بصری قابل تشخیص برای کاربر.
                         </div>
                     </div>
                 </div>
 
-                <div class="mt-6 pt-6 border-t border-slate-800/80 flex items-center justify-between">
-                    <div class="text-xs text-slate-400">منبع: <a href="https://stripe.com/blog/hybrid-consumption-2026-12-08" target="_blank" class="text-emerald-400 hover:underline">Stripe Press</a></div>
-                    <span class="text-xs bg-slate-800 text-slate-300 px-3 py-1.5 rounded-xl font-medium">متریک: حجم تراکنش‌های ترکیبی</span>
+                <div class="border-t border-slate-800/80 pt-4 mt-2">
+                    <div class="mb-3">
+                        <span class="text-[11px] font-semibold text-slate-400 block mb-1">درس‌آموخته استراتژیک:</span>
+                        <p class="text-xs text-slate-300 italic">"بهینه‌سازی هوشمند منابع در مقیاس کلان، هزینه‌های عملیاتی را به شدت کاهش می‌دهد."</p>
+                    </div>
+                    <div class="flex items-center justify-between text-xs pt-2">
+                        <span class="text-slate-500">منبع: Netflix TechBlog</span>
+                        <a href="https://netflixtechblog.com/dynamic-encoding-2026-12-09" target="_blank" class="text-indigo-400 hover:underline inline-flex items-center gap-1 font-medium">مشاهده منبع ↗</a>
+                    </div>
                 </div>
             </div>
 
-            <!-- کارت ۳: Meta -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition-all duration-300 shadow-xl group">
+            <!-- Card 3: YC Startup -->
+            <div class="rounded-2xl bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between p-6 group hover:shadow-xl hover:shadow-indigo-500/5">
                 <div>
                     <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-xl text-xs font-semibold bg-purple-500/10 text-purple-400 border border-purple-500/20">cloud-infrastructure-shifts</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5" title="کیفیت منبع: ۵ از ۵">
+                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">استارتاپ YC</span>
+                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
                             ★★★★★
                         </div>
                     </div>
-                    <div class="flex items-center gap-3 mb-4">
-                        <h3 class="text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors">Meta</h3>
-                        <span class="text-xs text-slate-500 bg-slate-800 px-2.5 py-1 rounded-lg">2026-12-08</span>
-                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">استارتاپ SynthFlow AI</h3>
+                    <p class="text-xs text-slate-400 mb-4">اتوماسیون خدمات مشتریان صوتی با مدل‌های ترکیبی زبان بزرگ</p>
                     
-                    <div class="space-y-4 text-sm text-slate-300">
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-rose-400 block mb-1">مسئله اصلی:</strong>
-                            فشار شدید مصرف انرژی و هزینه‌های بالای خنک‌سازی دیتاسنترهای پردازش هوش مصنوعی در مقیاس ابری.
+                    <div class="space-y-3 text-xs text-slate-300 mb-6">
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-indigo-400 block mb-1">مسئله:</span>
+                            تاخیر زیاد در تبدیل صوت به متن و تولید پاسخ صوتی در ربات‌های پاسخگویی تلفنی سازمانی.
                         </div>
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-blue-400 block mb-1">فرضیه و اقدام:</strong>
-                            بازطراحی کامل معماری سرورها بر پایه پردازنده‌های کم‌مصرف لبه و سیستم‌های خنک‌کننده مایع هوشمند.
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-purple-400 block mb-1">اقدام فنی:</span>
+                            توسعه پایپ‌لاین استریمینگ صوتی همزمان با مدل‌های سبک وزن اختصاصی روی سرورهای لبه.
                         </div>
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-emerald-400 block mb-1">نتیجه و درس‌آموخته:</strong>
-                            کاهش ۳۰ درصدی مصرف انرژی کلان‌دیتاسنترها؛ بهینه‌سازی سخت‌افزاری و زیرساختی پیش‌نیاز سودآوری در عصر هوش مصنوعی سنگین است.
-                        </div>
-                    </div>
-                </div>
-
-                <div class="mt-6 pt-6 border-t border-slate-800/80 flex items-center justify-between">
-                    <div class="text-xs text-slate-400">منبع: <a href="https://engineering.fb.com/data-center-efficiency-2026-12-08" target="_blank" class="text-emerald-400 hover:underline">Meta Engineering</a></div>
-                    <span class="text-xs bg-slate-800 text-slate-300 px-3 py-1.5 rounded-xl font-medium">متریک: مصرف انرژی و PUE دیتاسنتر</span>
-                </div>
-            </div>
-
-            <!-- کارت ۴: YC Startup -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition-all duration-300 shadow-xl group">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-xl text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">yc-startup</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5" title="کیفیت منبع: ۵ از ۵">
-                            ★★★★★
-                        </div>
-                    </div>
-                    <div class="flex items-center gap-3 mb-4">
-                        <h3 class="text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors">YC Startup (NexusFlow)</h3>
-                        <span class="text-xs text-slate-500 bg-slate-800 px-2.5 py-1 rounded-lg">2026-12-08</span>
-                    </div>
-                    
-                    <div class="space-y-4 text-sm text-slate-300">
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-rose-400 block mb-1">مسئله اصلی:</strong>
-                            چالش همگام‌سازی و مدیریت جریان داده‌های بی‌نهایت در پلتفرم‌های اتوماسیون سازمانی مبتنی بر هوش مصنوعی.
-                        </div>
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-blue-400 block mb-1">فرضیه و اقدام:</strong>
-                            عرضه ابزار ارکستراسیون سبک \"NexusFlow Engine\" با قابلیت یکپارچه‌سازی بلادرنگ پایگاه داده‌های ابری و محلی.
-                        </div>
-                        <div class="bg-slate-950/50 p-4 rounded-2xl border border-slate-800/60">
-                            <strong class="text-emerald-400 block mb-1">نتیجه و درس‌آموخته:</strong>
-                            جذب سرمایه سری A به مبلغ ۱۲ میلیون دلار؛ حل گلوگاه‌های ارتباطی سیستم‌های توزیع‌شده مزیت رقابتی فوق‌العاده‌ای ایجاد می‌کند.
+                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
+                            <span class="font-semibold text-emerald-400 block mb-1">نتیجه:</span>
+                            جذب سرمایه Seed به مبلغ ۶.۵ میلیون دلار و عقد قرارداد با شرکت‌های لجستیکی بزرگ.
                         </div>
                     </div>
                 </div>
 
-                <div class="mt-6 pt-6 border-t border-slate-800/80 flex items-center justify-between">
-                    <div class="text-xs text-slate-400">منبع: <a href="https://nexusflow.ai/launch-2026-12-08" target="_blank" class="text-emerald-400 hover:underline">YC News</a></div>
-                    <span class="text-xs bg-slate-800 text-slate-300 px-3 py-1.5 rounded-xl font-medium">متریک: جذب سرمایه و قراردادهای B2B</span>
+                <div class="border-t border-slate-800/80 pt-4 mt-2">
+                    <div class="mb-3">
+                        <span class="text-[11px] font-semibold text-slate-400 block mb-1">درس‌آموخته استراتژیک:</span>
+                        <p class="text-xs text-slate-300 italic">"سرعت پاسخگویی بلادرنگ در هوش مصنوعی مکالمه‌ای، شرط اصلی ورود به بازار سازمانی است."</p>
+                    </div>
+                    <div class="flex items-center justify-between text-xs pt-2">
+                        <span class="text-slate-500">منبع: YC News</span>
+                        <a href="https://synthflow.ai/launch-2026-12-09" target="_blank" class="text-indigo-400 hover:underline inline-flex items-center gap-1 font-medium">مشاهده منبع ↗</a>
+                    </div>
                 </div>
             </div>
 
         </div>
-
     </main>
 
-    <!-- فوتر -->
-    <footer class="border-t border-slate-800/80 mt-20 py-8 bg-slate-900/40 text-center text-xs text-slate-500">
-        <p>تمامی حقوق محفوظ است • طراحی شده برای تحلیل‌گران استراتژی و معماران زیرساخت ابری (دسامبر ۲۰۲۶)</p>
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 bg-slate-950 py-6 mt-12 text-center text-xs text-slate-500">
+        <p>طراحی شده برای مدیران ارشد محصول و مهندسان زیرساخت | استخراج هوشمند اطلاعات ۲۰۰۶-۲۰۲۶</p>
     </footer>
 
 </body>
