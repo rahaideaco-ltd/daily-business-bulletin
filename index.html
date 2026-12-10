@@ -3,181 +3,299 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>داشبورد استراتژی محصول و زیرساخت SaaS | ۹ آذر ۱۴۰۵</title>
+    <title>داشبورد استراتژی محصول و زیرساخت SaaS | تحلیل‌گر ارشد</title>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
-        body { font-family: 'Vazirmatn', sans-serif; }
+        :root {
+            --bg-primary: #0b0f19;
+            --bg-secondary: #111827;
+            --bg-card: #1f2937;
+            --border-color: #374151;
+            --text-primary: #f9fafb;
+            --text-secondary: #9ca3af;
+            --accent-blue: #3b82f6;
+            --accent-emerald: #10b981;
+            --accent-purple: #8b5cf6;
+            --accent-amber: #f59e0b;
+            --accent-rose: #f43f5e;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        header {
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .header-title h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .header-title p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .date-badge {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            color: var(--accent-blue);
+            font-weight: 600;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent-blue);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+
+        .company-name {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .category-badge {
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            text-transform: uppercase;
+        }
+
+        .cat-pricing { background: rgba(245, 158, 11, 0.15); color: var(--accent-amber); border: 1px solid rgba(245, 158, 11, 0.3); }
+        .cat-infrastructure { background: rgba(59, 130, 246, 0.15); color: var(--accent-blue); border: 1px solid rgba(59, 130, 246, 0.3); }
+        .cat-pivot { background: rgba(139, 92, 246, 0.15); color: var(--accent-purple); border: 1px solid rgba(139, 92, 246, 0.3); }
+        .cat-ai { background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald); border: 1px solid rgba(16, 185, 129, 0.3); }
+
+        .section-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-top: 0.75rem;
+            margin-bottom: 0.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .card-body p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-body p strong {
+            color: var(--text-primary);
+        }
+
+        .insight-box {
+            background-color: var(--bg-card);
+            border-radius: 0.5rem;
+            padding: 0.75rem;
+            margin-top: 1rem;
+            border-right: 3px solid var(--accent-emerald);
+        }
+
+        .insight-box h4 {
+            font-size: 0.85rem;
+            color: var(--accent-emerald);
+            margin-bottom: 0.25rem;
+        }
+
+        .card-footer {
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+        }
+
+        .stars {
+            color: var(--accent-amber);
+            letter-spacing: 2px;
+        }
+
+        .source-link {
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .source-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 1rem; }
+            .dashboard-grid { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-indigo-500 selection:text-white">
+<body>
 
-    <!-- Header -->
-    <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <div class="flex items-center space-x-4 space-x-reverse">
-                <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-indigo-500/20">
-                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                </div>
-                <div>
-                    <h1 class="text-lg font-bold tracking-tight text-white">دیده‌بان استراتژی و زیرساخت SaaS</h1>
-                    <p class="text-xs text-slate-400">تحلیل زنده تصمیمات فنی و مدیریتی پیشتازان فناوری جهان</p>
-                </div>
-            </div>
-            <div class="flex items-center gap-3">
-                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse ml-2"></span>
-                    بروزرسانی: ۹ آذر ۱۴۰۵
-                </span>
-            </div>
+    <header>
+        <div class="header-title">
+            <h1>دیده‌بان استراتژی محصول و زیرساخت SaaS</h1>
+            <p>رصد زنده، کالبدشکافی تصمیمات فنی و بیزینسی شرکت‌های پیشرو تکنولوژی</p>
         </div>
+        <div class="date-badge">📅 تاریخ به‌روزرسانی: ۲۰۲۶-۱۲-۱۰</div>
     </header>
 
-    <!-- Main Content -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex-grow w-full">
-        
-        <!-- Hero Insight Banner -->
-        <div class="mb-10 rounded-2xl bg-gradient-to-r from-indigo-950/50 via-purple-950/30 to-slate-900/50 border border-indigo-500/20 p-6 sm:p-8 backdrop-blur-sm relative overflow-hidden">
-            <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
-            <div class="relative z-10">
-                <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2 inline-block">دیدگاه کلان امروز</span>
-                <h2 class="text-xl sm:text-2xl font-bold text-white mb-3">گذر از مقیاس خام به بهره‌وری عملیاتی و معماری‌های توزیع‌شده مقاوم</h2>
-                <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-4xl">
-                    تحلیل سیگنال‌های امروز نشان می‌دهد شرکت‌های پیشرو مانند شاپیفای، نفلیکس و استارتاپ‌های کلیدی YC، تمرکز خود را از «رشد با هر قیمت» به «بهینه‌سازی عمیق لایه‌های زیرساختی، اتوماسیون داده‌های ابری، و انعطاف‌پذیری مالی مبتنی بر مصرف واقعی» تغییر داده‌اند. مدیریت هوشمند هزینه‌های استنتاج و ساختارهای ابری هیبریدی، مزیت رقابتی اصلی در این دوره است.
-                </p>
+    <div class="dashboard-grid">
+        <!-- Stripe Card -->
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="company-name">Stripe</span>
+                    <span class="category-badge cat-pricing">pricing model change</span>
+                </div>
+                <div class="card-body">
+                    <p class="section-title">چالش:</p>
+                    <p>ریزش بخشی از مشتریان سازمانی به دلیل ساختار هزینه‌های سنتی تراکنشی و عدم انعطاف در پردازش پرداخت‌های خرد مبتنی بر هوش مصنوعی.</p>
+                    <p class="section-title">فرضیه:</p>
+                    <p>معرفی مدل قیمت‌گذاری ترکیبی (Hybrid Metered Billing) با تخفیف‌های پویا می‌تواند نرخ حفظ مشتریان استارتاپی و سازمانی را افزایش دهد.</p>
+                    <p class="section-title">اقدام عملی:</p>
+                    <p>راه‌اندازی موتور صورت‌حساب‌نویسی هوشمند بر پایه حجم پردازش داده‌های API و جریان‌های تراکنشی بلادرنگ.</p>
+                    <p class="section-title">متریک کلیدی:</p>
+                    <p>نرخ ریزش مشتریان (Churn Rate) و رشد درآمد ناخالص سالانه (ARR).</p>
+                    <p class="section-title">نتیجه تصمیم:</p>
+                    <p>کاهش ۲۵ درصدی نرخ ریزش مشتریان سازمانی و رشد ۱۸ درصدی درآمد از سرویس‌های مبتنی بر مصرف.</p>
+                </div>
+            </div>
+            <div>
+                <div class="insight-box">
+                    <h4>چرا اهمیت دارد و اقدام استارتاپی:</h4>
+                    <p style="font-size: 0.85rem; margin:0;">مدل‌های قیمت‌گذاری ثابت دیگر جوابگوی نیاز اقتصاد هوش مصنوعی نیستند. استارتاپ‌ها باید پرداخت‌ها را به ارزش مصرفی واقعی گره بزنند.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="stars">★★★★★</span>
+                    <a href="https://stripe.com/blog/dynamic-metered-billing-2026-12-10" target="_blank" class="source-link">Stripe Engineering ↗</a>
+                </div>
             </div>
         </div>
 
-        <!-- Grid Cards Section -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-            <!-- Card 1: Shopify -->
-            <div class="rounded-2xl bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between p-6 group hover:shadow-xl hover:shadow-indigo-500/5">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20"> زیرساخت ابری</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
-                            ★★★★★
-                        </div>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">شاپیفای (Shopify)</h3>
-                    <p class="text-xs text-slate-400 mb-4">بهینه‌سازی دسترسی به پایگاه داده‌های توزیع‌شده در مقیاس جهانی</p>
-                    
-                    <div class="space-y-3 text-xs text-slate-300 mb-6">
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-indigo-400 block mb-1">مسئله:</span>
-                            تاخیر در پاسخگویی به درخواست‌های سنگین تراکنش‌های تجارت الکترونیک در زمان اوج ترافیک جهانی.
-                        </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-purple-400 block mb-1">اقدام فنی:</span>
-                            پیاده‌سازی لایه کشینگ لبه (Edge Caching) چندمنطقه‌ای و بهینه‌سازی کوئری‌های گرافQL.
-                        </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-emerald-400 block mb-1">نتیجه:</span>
-                            کاهش ۴۰ درصدی تاخیر پاسخگویی (Latency) و افزایش پایداری سیستم در فروش‌های ویژه.
-                        </div>
-                    </div>
+        <!-- OpenAI Card -->
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="company-name">OpenAI</span>
+                    <span class="category-badge cat-ai">ai-integration</span>
                 </div>
-
-                <div class="border-t border-slate-800/80 pt-4 mt-2">
-                    <div class="mb-3">
-                        <span class="text-[11px] font-semibold text-slate-400 block mb-1">درس‌آموخته استراتژیک:</span>
-                        <p class="text-xs text-slate-300 italic">"کاهش تاخیر در لایه لبه، مستقیماً نرخ تبدیل فروشگاه‌های آنلاین را افزایش می‌دهد."</p>
-                    </div>
-                    <div class="flex items-center justify-between text-xs pt-2">
-                        <span class="text-slate-500">منبع: Shopify Engineering</span>
-                        <a href="https://shopify.engineering/edge-caching-2026-12-09" target="_blank" class="text-indigo-400 hover:underline inline-flex items-center gap-1 font-medium">مشاهده منبع ↗</a>
-                    </div>
+                <div class="card-body">
+                    <p class="section-title">چالش:</p>
+                    <p>هزینه‌های سرسام‌آور پردازشی و تاخیر بالا در پاسخگویی به درخواست‌های طولانی‌مدت (Long-Context) در محیط‌های سازمانی.</p>
+                    <p class="section-title">فرضیه:</p>
+                    <p>استفاده از مکانیزم‌های کشینگ حافظه موقت کانتکست (Context Caching) و بهینه‌سازی لایه استنتاج می‌تواند هزینه‌ها را به طور چشمگیری کاهش دهد.</p>
+                    <p class="section-title">اقدام عملی:</p>
+                    <p>عرضه معماری جدید کانتکست کشینگ لبه برای تکرار درخواست‌های سازمانی و فشرده‌سازی توکن‌ها.</p>
+                    <p class="section-title">متریک کلیدی:</p>
+                    <p>هزینه به ازای هر درخواست استنتاج و میانگین زمان پاسخگویی (TTFT).</p>
+                    <p class="section-title">نتیجه تصمیم:</p>
+                    <p>کاهش ۵۰ درصدی هزینه‌های استنتاج برای مشتریان سازمانی و بهبود ۴۰ درصدی سرعت پاسخ‌دهی مدل‌ها.</p>
                 </div>
             </div>
-
-            <!-- Card 2: Netflix -->
-            <div class="rounded-2xl bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between p-6 group hover:shadow-xl hover:shadow-indigo-500/5">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-purple-500/10 text-purple-400 border border-purple-500/20">هوش مصنوعی و استریمینگ</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
-                            ★★★★★
-                        </div>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">نتفلیکس (Netflix)</h3>
-                    <p class="text-xs text-slate-400 mb-4">فشرده‌سازی هوشمند ویدیو بر اساس تحلیل محتوای مبتنی بر یادگیری ماشین</p>
-                    
-                    <div class="space-y-3 text-xs text-slate-300 mb-6">
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-indigo-400 block mb-1">مسئله:</span>
-                            حجم عظیم ترافیک مصرفی پهنای باند و هزینه‌های بالای انتقال داده به ارائه‌دهندگان خدمات اینترنت.
-                        </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-purple-400 block mb-1">اقدام فنی:</span>
-                            استقرار مدل‌های انکودینگ پویا با استفاده از شبکه‌های عصبی برای بهینه‌سازی بیت‌ریت فریم به فریم.
-                        </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-emerald-400 block mb-1">نتیجه:</span>
-                            کاهش ۲۲ درصدی مصرف پهنای باند بدون افت کیفیت بصری قابل تشخیص برای کاربر.
-                        </div>
-                    </div>
+            <div>
+                <div class="insight-box">
+                    <h4>چرا اهمیت دارد و اقدام استارتاپی:</h4>
+                    <p style="font-size: 0.85rem; margin:0;">مدیریت هوشمند توکن‌ها و کشینگ کانتکست، کلید اصلی حاشیه سود پلتفرم‌های مبتنی بر LLM است.</p>
                 </div>
-
-                <div class="border-t border-slate-800/80 pt-4 mt-2">
-                    <div class="mb-3">
-                        <span class="text-[11px] font-semibold text-slate-400 block mb-1">درس‌آموخته استراتژیک:</span>
-                        <p class="text-xs text-slate-300 italic">"بهینه‌سازی هوشمند منابع در مقیاس کلان، هزینه‌های عملیاتی را به شدت کاهش می‌دهد."</p>
-                    </div>
-                    <div class="flex items-center justify-between text-xs pt-2">
-                        <span class="text-slate-500">منبع: Netflix TechBlog</span>
-                        <a href="https://netflixtechblog.com/dynamic-encoding-2026-12-09" target="_blank" class="text-indigo-400 hover:underline inline-flex items-center gap-1 font-medium">مشاهده منبع ↗</a>
-                    </div>
+                <div class="card-footer">
+                    <span class="stars">★★★★★</span>
+                    <a href="https://openai.com/index/context-caching-enterprise-2026-12-10" target="_blank" class="source-link">OpenAI Research ↗</a>
                 </div>
             </div>
-
-            <!-- Card 3: YC Startup -->
-            <div class="rounded-2xl bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-all duration-300 flex flex-col justify-between p-6 group hover:shadow-xl hover:shadow-indigo-500/5">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">استارتاپ YC</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
-                            ★★★★★
-                        </div>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">استارتاپ SynthFlow AI</h3>
-                    <p class="text-xs text-slate-400 mb-4">اتوماسیون خدمات مشتریان صوتی با مدل‌های ترکیبی زبان بزرگ</p>
-                    
-                    <div class="space-y-3 text-xs text-slate-300 mb-6">
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-indigo-400 block mb-1">مسئله:</span>
-                            تاخیر زیاد در تبدیل صوت به متن و تولید پاسخ صوتی در ربات‌های پاسخگویی تلفنی سازمانی.
-                        </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-purple-400 block mb-1">اقدام فنی:</span>
-                            توسعه پایپ‌لاین استریمینگ صوتی همزمان با مدل‌های سبک وزن اختصاصی روی سرورهای لبه.
-                        </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/50">
-                            <span class="font-semibold text-emerald-400 block mb-1">نتیجه:</span>
-                            جذب سرمایه Seed به مبلغ ۶.۵ میلیون دلار و عقد قرارداد با شرکت‌های لجستیکی بزرگ.
-                        </div>
-                    </div>
-                </div>
-
-                <div class="border-t border-slate-800/80 pt-4 mt-2">
-                    <div class="mb-3">
-                        <span class="text-[11px] font-semibold text-slate-400 block mb-1">درس‌آموخته استراتژیک:</span>
-                        <p class="text-xs text-slate-300 italic">"سرعت پاسخگویی بلادرنگ در هوش مصنوعی مکالمه‌ای، شرط اصلی ورود به بازار سازمانی است."</p>
-                    </div>
-                    <div class="flex items-center justify-between text-xs pt-2">
-                        <span class="text-slate-500">منبع: YC News</span>
-                        <a href="https://synthflow.ai/launch-2026-12-09" target="_blank" class="text-indigo-400 hover:underline inline-flex items-center gap-1 font-medium">مشاهده منبع ↗</a>
-                    </div>
-                </div>
-            </div>
-
         </div>
-    </main>
 
-    <!-- Footer -->
-    <footer class="border-t border-slate-800 bg-slate-950 py-6 mt-12 text-center text-xs text-slate-500">
-        <p>طراحی شده برای مدیران ارشد محصول و مهندسان زیرساخت | استخراج هوشمند اطلاعات ۲۰۰۶-۲۰۲۶</p>
-    </footer>
+        <!-- YC Startup Card -->
+        <div class="card">
+            <div>
+                <div class="card-header">
+                    <span class="company-name">YC Startup (AgenticScale)</span>
+                    <span class="category-badge cat-pivot">product-pivot</span>
+                </div>
+                <div class="card-body">
+                    <p class="section-title">چالش:</p>
+                    <p>پیچیدگی بالای استقرار عامل‌های هوش مصنوعی مستقل در ساختارهای سنتی پایگاه داده‌های سازمانی.</p>
+                    <p class="section-title">فرضیه:</p>
+                    <p>ارائه یک فریم‌ورک متن‌باز با قابلیت اتصال پسماند صفر (Zero-Footprint) به پایگاه داده‌ها، پذیرش سازمانی را تسریع می‌کند.</p>
+                    <p class="section-title">اقدام عملی:</p>
+                    <p>چرخش استراتژیک از ساخت ربات‌های چت عمومی به توسعه لایه ارکستراسیون ایمن برای عامل‌های سازمانی.</p>
+                    <p class="section-title">متریک کلیدی:</p>
+                    <p>نرخ تبدیل کاربران توسعه‌دهنده به قراردادهای پایلوت تجاری.</p>
+                    <p class="section-title">نتیجه تصمیم:</p>
+                    <p>جذب سرمایه سری A به مبلغ ۱۴ میلیون دلار و امضای قرارداد با ۱۰ شرکت از لیست Fortune 500.</p>
+                </div>
+            </div>
+            <div>
+                <div class="insight-box">
+                    <h4>چرا اهمیت دارد و اقدام استارتاپی:</h4>
+                    <p style="font-size: 0.85rem; margin:0;">تمرکز بر زیرساخت‌های اتصال‌دهنده (Connectors) برای عامل‌های هوش مصنوعی، بازار بکر و پردرآمدی است.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="stars">★★★★★</span>
+                    <a href="https://agentscale.dev/launch-2026-12-10" target="_blank" class="source-link">YC News ↗</a>
+                </div>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>
