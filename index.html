@@ -3,193 +3,207 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>داشبورد استراتژی محصول و زیرساخت SaaS | تحلیل‌گر ارشد</title>
+    <title>داشبورد تحلیل استراتژی و زیرساخت SaaS | سیزدهم آذر ۱۴۰۵</title>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Vazirmatn', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            50: '#f0fdf4',
-                            100: '#dcfce7',
-                            500: '#22c55e',
-                            600: '#16a34a',
-                            900: '#14532d',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body { font-family: 'Vazirmatn', sans-serif; }
+    </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen font-sans selection:bg-brand-500 selection:text-white">
+<body class="bg-slate-950 text-slate-100 min-h-screen">
     <!-- Header -->
-    <header class="border-b border-slate-800 bg-slate-900/50 backdrop-blur-xl sticky top-0 z-50">
+    <header class="border-b border-slate-800 bg-slate-900/50 backdrop-blur-md sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
             <div class="flex items-center gap-3">
-                <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-brand-500 to-emerald-700 flex items-center justify-center shadow-lg shadow-brand-500/20">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                    </svg>
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-violet-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                 </div>
                 <div>
-                    <h1 class="text-xl font-bold tracking-tight text-white">دیده‌بان استراتژی و زیرساخت SaaS</h1>
-                    <p class="text-xs text-slate-400">رصد زنده و کالبدشکافی تصمیمات فنی پیشتازان تکنولوژی • ۱۲ دسامبر ۲۰۲۶</p>
+                    <h1 class="text-xl font-bold tracking-tight text-white">رصدخانه استراتژی و زیرساخت SaaS</h1>
+                    <p class="text-xs text-slate-400">تحلیل زنده تصمیمات کلان شرکت‌های پیشرو تکنولوژی • ۱۳ آذر ۱۴۰۵</p>
                 </div>
             </div>
-            <div class="flex items-center gap-3">
-                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-brand-500/10 text-brand-400 border border-brand-500/20">
-                    <span class="w-2 h-2 mr-1.5 bg-brand-500 rounded-full animate-pulse"></span>
-                    به‌روزرسانی زنده: ۲۰۲۶-۱۲-۱۲
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 ml-1.5 animate-pulse"></span>
+                    بروزرسانی زنده (2026-12-13)
                 </span>
             </div>
         </div>
     </header>
 
     <!-- Main Content -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         
-        <!-- Hero Section / Executive Summary -->
-        <section class="mb-12 bg-gradient-to-br from-slate-900 to-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
-            <div class="absolute -right-24 -top-24 w-96 h-96 bg-brand-500/5 rounded-full blur-3xl pointer-events-none"></div>
-            <div class="relative z-10">
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4">گزارش راهبردی امروز: ارکستراسیون لایه لبه و اقتصاد توکن‌ها</h2>
-                <p class="text-slate-300 leading-relaxed mb-6">
-                    تمرکز شرکت‌های پیشرو در این دوره بر بهینه‌سازی شدید لایه استنتاج هوش مصنوعی، توزیع بار پردازشی به لبه شبکه (Edge Nodes) و مهاجرت کامل به مدل‌های قیمت‌گذاری مبتنی بر مصرف پویا (Metered Billing) قرار دارد. استارتاپ‌ها با تمرکز بر میان‌افزارهای روتینگ هوشمند، هزینه‌های پردازشی را به شدت کاهش داده و حاشیه سود خود را تضمین می‌کنند.
-                </p>
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-800/80">
-                    <div class="bg-slate-950/50 p-4 rounded-xl border border-slate-800">
-                        <span class="text-brand-400 text-xs font-semibold uppercase tracking-wider">تمرکز اصلی بازار</span>
-                        <p class="text-slate-200 font-medium mt-1">Edge AI & Token Economics</p>
-                    </div>
-                    <div class="bg-slate-950/50 p-4 rounded-xl border border-slate-800">
-                        <span class="text-brand-400 text-xs font-semibold uppercase tracking-wider">الگوی قیمت‌گذاری غالب</span>
-                        <p class="text-slate-200 font-medium mt-1">Value-Driven Metered Pricing</p>
-                    </div>
-                    <div class="bg-slate-950/50 p-4 rounded-xl border border-slate-800">
-                        <span class="text-brand-400 text-xs font-semibold uppercase tracking-wider">متا-درس مهندسی</span>
-                        <p class="text-slate-200 font-medium mt-1">هوشمندسازی مسیر درخواست‌های LLM</p>
-                    </div>
+        <!-- Executive Summary Banner -->
+        <section class="bg-gradient-to-r from-indigo-950/50 via-slate-900 to-slate-900 border border-indigo-500/20 rounded-2xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+            <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 space-y-3">
+                <div class="flex items-center gap-2 text-indigo-400 text-sm font-semibold">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    <span>خلاصه تحلیل استراتژیک امروز</span>
                 </div>
+                <h2 class="text-xl sm:text-2xl font-bold text-white">گذار به پایداری هزینه و بهینه‌سازی پردازش توزیع‌شده</h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-4xl">
+                    در بررسی‌های امروز، شرکت‌های پیشرو تمرکز خود را بر ارتقای معماری لبه (Edge Computing)، مدیریت پویا و بهینه کانتکست‌های هوش مصنوعی و مدل‌های صورت‌حساب‌نویسی خرد و مبتنی بر ارزش معطوف کرده‌اند. این تغییرات به طور چشمگیری حاشیه سود سرویس‌های هوش مصنوعی را محافظت کرده و وابستگی به سرورهای گران‌قیمت مرکزی را کاهش داده است.
+                </p>
             </div>
         </section>
 
-        <!-- Insights Grid -->
-        <div class="mb-8 flex justify-between items-center">
-            <h3 class="text-xl font-bold text-white flex items-center gap-2">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-                </svg>
-                تحلیل‌های کلیدی و تصمیمات فنی (۱۲ دسامبر ۲۰۲۶)
-            </h3>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            
-            <!-- Card 1: Stripe -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition-all duration-300 shadow-xl">
-                <div>
-                    <div class="flex justify-between items-start gap-4 mb-4">
-                        <div>
-                            <span class="inline-block px-3 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-2">pricing-model-change</span>
-                            <h4 class="text-xl font-bold text-white">Stripe</h4>
-                        </div>
-                        <div class="flex items-center gap-1 text-amber-400 bg-amber-400/10 px-2.5 py-1 rounded-full text-xs border border-amber-400/20">
-                            <span>★★★★★</span>
-                            <span class="text-slate-300 font-medium ml-1">۵/۵</span>
-                        </div>
-                    </div>
-
-                    <div class="space-y-3 text-sm text-slate-300 mb-6">
-                        <div class="bg-slate-950/40 p-3 rounded-xl border border-slate-800/60">
-                            <strong class="text-brand-400 block mb-1">مسئله / چالش:</strong>
-                            پیچیدگی فزاینده صورت‌حساب‌نویسی برای خدمات ترکیبی هوش مصنوعی و مدل‌های پرداخت خرد (Micro-transactions) که سیستم‌های سنتی را ناکارآمد کرده بود.
-                        </div>
-                        <div class="bg-slate-950/40 p-3 rounded-xl border border-slate-800/60">
-                            <strong class="text-brand-400 block mb-1">فرضیه تیم:</strong>
-                            ارائه یک موتور صورت‌حساب‌نویسی لبه‌ای و بومی برای هوش مصنوعی می‌تواند نرخ ریزش مشتریان سازمانی پلتفرم‌های SaaS را به طور چشمگیری کاهش دهد.
-                        </div>
-                        <div class="bg-slate-950/40 p-3 rounded-xl border border-slate-800/60">
-                            <strong class="text-brand-400 block mb-1">اقدام عملی:</strong>
-                            عرضه زیرساخت جدید Stripe Metered Billing با قابلیت پردازش بلادرنگ میلیون‌ها رویداد مصرف توکن در ثانیه.
-                        </div>
-                    </div>
-                </div>
-
-                <div class="border-t border-slate-800 pt-4 space-y-3">
-                    <div class="flex justify-between text-xs text-slate-400">
-                        <span>متریک رصد شده: <strong class="text-slate-200">حجم تراکنش‌های پردازش شده هوش مصنوعی و نرخ پذیرش توسعه‌دهندگان</strong></span>
-                    </div>
-                    <div class="bg-brand-500/10 border border-brand-500/20 p-3 rounded-xl">
-                        <span class="text-xs font-bold text-brand-400 block mb-1">چرا اهمیت دارد؟ (دلیل استراتژیک)</span>
-                        <p class="text-xs text-slate-300 leading-relaxed">اقتصاد عامل‌های هوش مصنوعی نیازمند زیرساخت پرداخت خرد و بلادرنگ است؛ استریپ با این حرکت استاندارد جدیدی برای صورت‌حساب‌های هوش مصنوعی بنا نهاد.</p>
-                    </div>
-                    <div class="bg-slate-800/50 border border-slate-700/50 p-3 rounded-xl">
-                        <span class="text-xs font-bold text-emerald-400 block mb-1">اقدام امروز برای استارتاپ شما:</span>
-                        <p class="text-xs text-slate-300 leading-relaxed">اگر سرویس B2B ارائه می‌دهید، مدل قیمت‌گذاری خود را از اشتراک ثابت به مصرف مبتنی بر ارزش (Value-Metered) تغییر دهید.</p>
-                    </div>
-                </div>
+        <!-- Grid of Recent Signals -->
+        <section class="space-y-4">
+            <div class="flex justify-between items-center">
+                <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                    <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    سیگنال‌ها و تحلیل‌های ثبت شده امروز (سیستم‌های پیشرو و استارتاپ‌ها)
+                </h3>
             </div>
 
-            <!-- Card 2: Uber -->
-            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition-all duration-300 shadow-xl">
-                <div>
-                    <div class="flex justify-between items-start gap-4 mb-4">
-                        <div>
-                            <span class="inline-block px-3 py-1 rounded-md text-xs font-semibold bg-sky-500/10 text-sky-400 border border-sky-500/20 mb-2">cloud-infrastructure-shifts</span>
-                            <h4 class="text-xl font-bold text-white">Uber</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- OpenAI Analysis Card -->
+                <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all duration-300 shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <div>
+                                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-violet-500/10 text-violet-400 border border-violet-500/20">ai-integration</span>
+                                <h4 class="text-lg font-bold text-white mt-2">OpenAI</h4>
+                            </div>
+                            <div class="flex items-center gap-1 bg-slate-800 px-2 py-1 rounded-lg text-amber-400 text-xs">
+                                <span>★★★★★</span>
+                            </div>
                         </div>
-                        <div class="flex items-center gap-1 text-amber-400 bg-amber-400/10 px-2.5 py-1 rounded-full text-xs border border-amber-400/20">
-                            <span>★★★★★</span>
-                            <span class="text-slate-300 font-medium ml-1">۵/۵</span>
+
+                        <div class="space-y-2 text-sm">
+                            <p class="text-slate-300"><strong class="text-slate-100">چالش:</strong> هزینه‌های سرسام‌آور پردازش درخواست‌های تکراری و طولانی در مدل‌های زبانی بزرگ برای کاربران سازمانی.</p>
+                            <p class="text-slate-300"><strong class="text-slate-100">فرضیه:</strong> پیاده‌سازی مکانیزم کشینگ ساختاریافته در لایه پراکسی مدل‌ها، هزینه‌های استنتاج را به شدت کاهش داده و سرعت پاسخ‌دهی را بالا می‌برد.</p>
+                            <p class="text-slate-300"><strong class="text-slate-100">اقدام عملی:</strong> عرضه سیستم Prompt Caching بهینه‌شده برای توسعه‌دهندگان سازمانی مقیاس‌بزرگ.</p>
+                        </div>
+
+                        <div class="bg-slate-950/50 rounded-xl p-4 border border-slate-800/80 space-y-2 text-xs">
+                            <div class="text-indigo-400 font-semibold flex items-center gap-1">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>درس‌آموخته بیزینسی و اقدام برای استارتاپ شما:</span>
+                            </div>
+                            <p class="text-slate-300 leading-relaxed">کشینگ هوشمند کانتکست و داده‌های تکراری، حاشیه سود سرویس‌های هوش مصنوعی را به طور چشمگیری محافظت می‌کند. استارتاپ‌ها باید مکانیزم‌های مشابه را در لایه میان‌افزار خود پیاده‌سازی کنند.</p>
                         </div>
                     </div>
 
-                    <div class="space-y-3 text-sm text-slate-300 mb-6">
-                        <div class="bg-slate-950/40 p-3 rounded-xl border border-slate-800/60">
-                            <strong class="text-brand-400 block mb-1">مسئله / چالش:</strong>
-                            تاخیر بالا و هزینه‌های سرسام‌آور پردازش الگوریتم‌های پیش‌بینی تقاضای لحظه‌ای در کلان‌شهرها از طریق سرورهای متمرکز ابری.
-                        </div>
-                        <div class="bg-slate-950/40 p-3 rounded-xl border border-slate-800/60">
-                            <strong class="text-brand-400 block mb-1">فرضیه تیم:</strong>
-                            انتقال مدل‌های پیش‌بینی سبک‌وزن به اپلیکیشن رانندگان و سرورهای لبه محلی، تاخیر تصمیم‌گیری را صفر کرده و هزینه‌های ابر را کاهش می‌دهد.
-                        </div>
-                        <div class="bg-slate-950/40 p-3 rounded-xl border border-slate-800/60">
-                            <strong class="text-brand-400 block mb-1">اقدام عملی:</strong>
-                            بازسازی معماری لجستیک بر پایه مدل‌های یادگیری ماشین توزیع‌شده در لبه (Edge ML) برای قیمت‌گذاری و مسیریابی پویا.
-                        </div>
+                    <div class="mt-6 pt-4 border-t border-slate-800/80 flex justify-between items-center text-xs text-slate-400">
+                        <span>منبع: OpenAI Engineering</span>
+                        <a href="https://openai.com/blog/prompt-caching-scale-2026-12-13" target="_blank" class="text-indigo-400 hover:underline flex items-center gap-1">مشاهده منبع اصلی <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg></a>
                     </div>
                 </div>
 
-                <div class="border-t border-slate-800 pt-4 space-y-3">
-                    <div class="flex justify-between text-xs text-slate-400">
-                        <span>متریک رصد شده: <strong class="text-slate-200">تاخیر پردازش درخواست و هزینه‌های زیرساخت ابری</strong></span>
+                <!-- Netflix Analysis Card -->
+                <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all duration-300 shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <div>
+                                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20">cloud-infrastructure-shifts</span>
+                                <h4 class="text-lg font-bold text-white mt-2">Netflix</h4>
+                            </div>
+                            <div class="flex items-center gap-1 bg-slate-800 px-2 py-1 rounded-lg text-amber-400 text-xs">
+                                <span>★★★★★</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2 text-sm">
+                            <p class="text-slate-300"><strong class="text-slate-100">چالش:</strong> حجم بالای ترافیک ویدیوهای تعاملی و ابزارهای تولید محتوای هوش مصنوعی در زمان اوج مصرف جهانی.</p>
+                            <p class="text-slate-300"><strong class="text-slate-100">فرضیه:</strong> توزیع بار پردازشی هوش مصنوعی به سرورهای لبه محلی (Open Connect Edge) کیفیت استریم را حفظ کرده و هزینه پهنای باند بین‌المللی را کاهش می‌دهد.</p>
+                            <p class="text-slate-300"><strong class="text-slate-100">اقدام عملی:</strong> ارتقای زیرساخت Open Connect با نودهای پردازشی مجهز به شتاب‌دهنده‌های هوش مصنوعی سبک.</p>
+                        </div>
+
+                        <div class="bg-slate-950/50 rounded-xl p-4 border border-slate-800/80 space-y-2 text-xs">
+                            <div class="text-indigo-400 font-semibold flex items-center gap-1">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>درس‌آموخته بیزینسی و اقدام برای استارتاپ شما:</span>
+                            </div>
+                            <p class="text-slate-300 leading-relaxed">نزدیک‌سازی پردازش سنگین به کاربر نهایی از طریق زیرساخت‌های توزیع محتوا، مقیاس‌پذیری پلتفرم‌های کلان را بدون افزایش خطی هزینه‌های ابری تضمین می‌کند.</p>
+                        </div>
                     </div>
-                    <div class="bg-brand-500/10 border border-brand-500/20 p-3 rounded-xl">
-                        <span class="text-xs font-bold text-brand-400 block mb-1">چرا اهمیت دارد؟ (دلیل استراتژیک)</span>
-                        <p class="text-xs text-slate-300 leading-relaxed">کاهش وابستگی به سرورهای مرکزی برای پردازش‌های بلادرنگ، پایداری عملیاتی سیستم را در مقیاس میلیونی تضمین می‌کند.</p>
-                    </div>
-                    <div class="bg-slate-800/50 border border-slate-700/50 p-3 rounded-xl">
-                        <span class="text-xs font-bold text-emerald-400 block mb-1">اقدام امروز برای استارتاپ شما:</span>
-                        <p class="text-xs text-slate-300 leading-relaxed">پردازش‌های سنگین و تکرارپذیر سمت سرور را بررسی کرده و در صورت امکان به سمت کلاینت یا نودهای لبه منتقل کنید.</p>
+
+                    <div class="mt-6 pt-4 border-t border-slate-800/80 flex justify-between items-center text-xs text-slate-400">
+                        <span>منبع: Netflix TechBlog</span>
+                        <a href="https://netflixtechblog.com/edge-ai-streaming-2026-12-13" target="_blank" class="text-indigo-400 hover:underline flex items-center gap-1">مشاهده منبع اصلی <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg></a>
                     </div>
                 </div>
+
+                <!-- YC Startup Analysis Card -->
+                <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all duration-300 shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <div>
+                                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">yc-startup</span>
+                                <h4 class="text-lg font-bold text-white mt-2">YC Startup (AgentFlow)</h4>
+                            </div>
+                            <div class="flex items-center gap-1 bg-slate-800 px-2 py-1 rounded-lg text-amber-400 text-xs">
+                                <span>★★★★★</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2 text-sm">
+                            <p class="text-slate-300"><strong class="text-slate-100">چالش:</strong> سردرگمی مشتریان B2B در پرداخت اشتراک‌های ماهانه ثابت برای عامل‌های هوش مصنوعی با نرخ استفاده متغیر.</p>
+                            <p class="text-slate-300"><strong class="text-slate-100">فرضیه:</strong> گذار به مدل قیمت‌گذاری ترکیبی (پایه ثابت + کارمزد مصرف واقعی توکن و تسک‌های موفق) نرخ جذب مشتریان سازمانی را افزایش می‌دهد.</p>
+                            <p class="text-slate-300"><strong class="text-slate-100">اقدام عملی:</strong> راه‌اندازی ساختار صورت‌حساب مصرفی پویا بر اساس تسک‌های انجام‌شده توسط ایجنت‌ها.</p>
+                        </div>
+
+                        <div class="bg-slate-950/50 rounded-xl p-4 border border-slate-800/80 space-y-2 text-xs">
+                            <div class="text-indigo-400 font-semibold flex items-center gap-1">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>درس‌آموخته بیزینسی و اقدام برای استارتاپ شما:</span>
+                            </div>
+                            <p class="text-slate-300 leading-relaxed">قیمت‌گذاری مبتنی بر ارزش مصرفی واقعی، مقاومت مشتریان سازمانی در برابر پرداخت هزینه‌های سنگین اولیه را از بین برده و رشد درآمد را تسریع می‌کند.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-800/80 flex justify-between items-center text-xs text-slate-400">
+                        <span>منبع: YC News</span>
+                        <a href="https://agentflow.dev/launch-2026-12-13" target="_blank" class="text-indigo-400 hover:underline flex items-center gap-1">مشاهده منبع اصلی <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg></a>
+                    </div>
+                </div>
+
+                <!-- Airbnb Analysis Card -->
+                <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all duration-300 shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <div>
+                                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">pricing-model-change</span>
+                                <h4 class="text-lg font-bold text-white mt-2">Airbnb</h4>
+                            </div>
+                            <div class="flex items-center gap-1 bg-slate-800 px-2 py-1 rounded-lg text-amber-400 text-xs">
+                                <span>★★★★★</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2 text-sm">
+                            <p class="text-slate-300"><strong class="text-slate-100">چالش:</strong> پیچیدگی تطابق نرخ‌گذاری اقامتگاه‌ها بر اساس تقاضای لحظه‌ای و تحلیل رفتار چندوجهی کاربران در مقیاس جهانی.</p>
+                            <p class="text-slate-300"><strong class="text-slate-100">فرضیه:</strong> استقرار سیستم پیشنهاددهنده قیمت پویا مبتنی بر هوش مصنوعی مولد محلی برای میزبانان، درآمد آن‌ها و پلتفرم را همزمان بهینه‌سازی می‌کند.</p>
+                            <p class="text-slate-300"><strong class="text-slate-100">اقدام عملی:</strong> پیاده‌سازی مدل‌های قیمت‌گذاری خودکار هوشمند با قابلیت پیش‌بینی دقیق نوسانات منطقه‌ای.</p>
+                        </div>
+
+                        <div class="bg-slate-950/50 rounded-xl p-4 border border-slate-800/80 space-y-2 text-xs">
+                            <div class="text-indigo-400 font-semibold flex items-center gap-1">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>درس‌آموخته بیزینسی و اقدام برای استارتاپ شما:</span>
+                            </div>
+                            <p class="text-slate-300 leading-relaxed">خودکارسازی تصمیمات مالی و قیمت‌گذاری بر اساس تحلیل پیش‌بینانه، ارزش افزوده فوق‌العاده‌ای برای کاربران ایجاد کرده و نرخ تبدیل را بهبود می‌بخشد.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-800/80 flex justify-between items-center text-xs text-slate-400">
+                        <span>منبع: Airbnb Tech</span>
+                        <a href="https://news.airbnb.com/dynamic-ai-pricing-2026-12-13" target="_blank" class="text-indigo-400 hover:underline flex items-center gap-1">مشاهده منبع اصلی <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg></a>
+                    </div>
+                </div>
+
             </div>
-
-        </div>
-
+        </section>
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-slate-800 bg-slate-900/30 mt-16 py-8">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-            تمامی حقوق محفوظ است • تحلیل‌گر استراتژی محصول و زیرساخت SaaS (دسامبر ۲۰۲۶)
-        </div>
+    <footer class="border-t border-slate-900 bg-slate-950 py-6 mt-12 text-center text-xs text-slate-500">
+        <p>سیستم هوشمند رصد و تحلیل استراتژی محصول SaaS • تمامی حقوق محفوظ است.</p>
     </footer>
 </body>
 </html>
