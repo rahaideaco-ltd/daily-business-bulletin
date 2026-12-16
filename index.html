@@ -3,141 +3,213 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>داشبورد استراتژی محصول و زیرساخت SaaS | رصد هوشمند ۲۰۲۶</title>
+    <title>داشبورد استراتژی محصول و زیرساخت SaaS | ۱۶ دسامبر ۲۰۲۶</title>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            900: '#0b0f19',
+                            800: '#111827',
+                            700: '#1f2937',
+                            600: '#374151',
+                        },
+                        accent: {
+                            blue: '#3b82f6',
+                            purple: '#8b5cf6',
+                            emerald: '#10b981',
+                            amber: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
     <style>
-        body { font-family: 'Vazirmatn', sans-serif; }
+        .glass-card {
+            background: rgba(17, 24, 39, 0.75);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glow-effect:hover {
+            box-shadow: 0 0 25px rgba(59, 130, 246, 0.15);
+        }
+        .badge-pricing { background-color: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
+        .badge-infrastructure { background-color: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+        .badge-ai { background-color: rgba(139, 92, 246, 0.15); color: #a78bfa; border: 1px solid rgba(139, 92, 246, 0.3); }
+        .badge-startup { background-color: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen">
-    <!-- Header -->
-    <header class="border-b border-slate-800 bg-slate-900/50 backdrop-blur-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <div class="flex items-center space-x-4 space-x-reverse">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-violet-500 flex items-center justify-center shadow-lg shadow-indigo-500/30">
-                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+<body class="bg-dark-900 text-gray-100 font-sans antialiased min-h-screen selection:bg-blue-500 selection:text-white">
+
+    <!-- Header Section -->
+    <header class="border-b border-gray-800 bg-dark-900/80 sticky top-0 z-50 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <div class="flex items-center gap-3">
+                    <span class="inline-flex items-center justify-center p-2 bg-blue-500/10 text-blue-400 rounded-xl border border-blue-500/20">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </span>
+                    <h1 class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-blue-400 via-purple-400 to-emerald-400 bg-clip-text text-transparent">
+                        رصدخانه استراتژی SaaS و هوش مصنوعی
+                    </h1>
                 </div>
-                <div>
-                    <h1 class="text-xl font-bold tracking-tight text-white">دیده‌بان استراتژی SaaS</h1>
-                    <p class="text-xs text-slate-400">کالبدشکافی زنده تصمیمات فنی و مدیریتی پیشتازان تکنولوژی</p>
-                </div>
+                <p class="text-sm text-gray-400 mt-1">تحلیل زنده تصمیمات فنی، زیرساختی و مدل‌های کسب‌وکار پیشتازان تکنولوژی</p>
             </div>
-            <div class="flex items-center gap-3">
-                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                    <span class="w-2 h-2 mr-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                    بروزرسانی: ۱۶ دسامبر ۲۰۲۶
-                </span>
+            <div class="flex items-center gap-4">
+                <div class="px-4 py-2 bg-dark-800 rounded-xl border border-gray-700/60 text-sm flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span class="text-gray-300 font-medium">تاریخ به‌روزرسانی:</span>
+                    <span class="text-white font-semibold dir-ltr">16 دسامبر 2026</span>
+                </div>
             </div>
         </div>
     </header>
 
-    <!-- Main Content -->
+    <!-- Main Content Grid -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <!-- Intro Banner -->
-        <div class="mb-10 rounded-2xl bg-gradient-to-r from-indigo-900/40 via-purple-900/20 to-slate-900/40 border border-indigo-500/20 p-8 shadow-xl relative overflow-hidden">
-            <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-indigo-500/10 rounded-full blur-3xl"></div>
-            <div class="relative z-10 max-w-3xl">
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-3">تحلیل استراتژیک تغییرات زیرساختی و قیمت‌گذاری</h2>
-                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                    گزارش جامع امروز شامل آخرین پیاده‌سازی‌های هوش مصنوعی مولد، بهینه‌سازی‌های مقیاس‌پذیری ابری و مدل‌های نوین درآمدی در شرکت‌های پیشرو نظیر OpenAI، Meta، Stripe و استارتاپ‌های برتر Y-Combinator است.
-                </p>
-            </div>
+        
+        <!-- Section Intro -->
+        <div class="mb-10 text-center max-w-3xl mx-auto">
+            <h2 class="text-xl font-bold text-white mb-2">کالبدشکافی آخرین سیگنال‌های وب و تصمیمات حیاتی شرکت‌ها</h2>
+            <p class="text-gray-400 text-sm leading-relaxed">گزارش تخصصی امروز شامل آخرین تغییرات ساختاری در مدل‌های قیمت‌گذاری سازمانی هوش مصنوعی و بهینه‌سازی زیرساخت‌های رایانش توزیع‌شده است.</p>
         </div>
 
-        <!-- Grid Cards -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <!-- Card 1 -->
-            <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 shadow-xl hover:border-slate-700 transition duration-300 flex flex-col justify-between">
+            
+            <!-- Card 1: OpenAI -->
+            <div class="glass-card rounded-2xl p-6 glow-effect transition-all duration-300 flex flex-col justify-between">
                 <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20">
-                            pricing-model-change
-                        </span>
-                        <div class="flex items-center text-amber-400 text-sm">
-                            ★★★★★
+                    <div class="flex justify-between items-start gap-4 mb-4">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-lg text-xs font-semibold badge-pricing mb-2">تغییر مدل قیمت‌گذاری</span>
+                            <h3 class="text-xl font-bold text-white">OpenAI</h3>
+                        </div>
+                        <div class="flex items-center text-amber-400 text-xs gap-1 bg-dark-800 px-2.5 py-1 rounded-lg border border-gray-700">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            <span class="text-gray-400 ml-1">(5/5)</span>
                         </div>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">OpenAI</h3>
-                    <p class="text-xs text-indigo-400 font-medium mb-4">منبع: OpenAI Enterprise Blog (کیفیت: ۵ ستاره)</p>
-                    
-                    <div class="space-y-3 text-sm text-slate-300 mb-6">
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                            <span class="font-semibold text-slate-200">مسئله:</span> عدم انطباق مدل‌های اشتراک ثابت با نوسانات شدید پردازشی و درخواست‌های سنگین سازمانی در مقیاس بالا.
+
+                    <!-- Problem & Hypothesis -->
+                    <div class="space-y-3 mb-6 text-sm">
+                        <div class="bg-dark-800/60 p-3.5 rounded-xl border border-gray-800">
+                            <span class="text-red-400 font-semibold block mb-1">مسئله اصلی:</span>
+                            <p class="text-gray-300 leading-relaxed">عدم انطباق مدل‌های اشتراک ثابت با نوسانات شدید پردازشی و درخواست‌های سنگین سازمانی در مقیاس بالا.</p>
                         </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                            <span class="font-semibold text-slate-200">فرضیه:</span> ارائه ساختار قیمت‌گذاری شناور مبتنی بر ردیابی بلادرنگ پیچیدگی پرامپت‌ها، نرخ بازگشت سرمایه مشتریان سازمانی را تضمین می‌کند.
+                        <div class="bg-dark-800/60 p-3.5 rounded-xl border border-gray-800">
+                            <span class="text-blue-400 font-semibold block mb-1">فرضیه استراتژیک:</span>
+                            <p class="text-gray-300 leading-relaxed">ارائه ساختار قیمت‌گذاری شناور مبتنی بر ردیابی بلادرنگ پیچیدگی پرامپت‌ها، نرخ بازگشت سرمایه مشتریان سازمانی را تضمین می‌کند.</p>
                         </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                            <span class="font-semibold text-slate-200">اقدام عملی:</span> راه‌اندازی پلن‌های اختصاصی شناور با قابلیت تسویه پویا بر اساس بار محاسباتی واقعی (Dynamic Compute Pricing).
+                    </div>
+
+                    <!-- Action & Outcome -->
+                    <div class="border-t border-gray-800/80 pt-4 mb-6 space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">اقدام اجرایی:</span>
+                            <span class="text-gray-200 font-medium text-left">راه‌اندازی پلن‌های اختصاصی شناور با تسویه پویا</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">متریک ارزیابی:</span>
+                            <span class="text-gray-200 font-medium text-left">نرخ ریزش و افزایش NRR سازمانی</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">نتیجه نهایی:</span>
+                            <span class="text-emerald-400 font-medium text-left">توسعه قراردادهای بزرگ و رضایت حداکثری</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="border-t border-slate-800 pt-4 space-y-3">
-                    <div class="flex items-center justify-between text-xs">
-                        <span class="text-slate-400">متریک کلیدی:</span>
-                        <span class="text-emerald-400 font-medium">نرخ ریزش مشتریان سازمانی و افزایش درآمد خالص حفظ شده (NRR)</span>
+                <!-- Insights & Recommendations -->
+                <div class="space-y-3 pt-4 border-t border-gray-800">
+                    <div class="p-3 bg-blue-950/20 border border-blue-500/20 rounded-xl">
+                        <span class="text-xs font-bold text-blue-400 block mb-1">💡 چرا اهمیت دارد:</span>
+                        <p class="text-xs text-gray-300 leading-relaxed">قیمت‌گذاری مبتنی بر ارزش مصرفی واقعی، ریسک مالی پذیرش هوش مصنوعی را برای سازمان‌های بزرگ به حداقل می‌رساند.</p>
                     </div>
-                    <div class="bg-indigo-950/40 border border-indigo-500/20 p-3 rounded-xl">
-                        <p class="text-xs font-semibold text-indigo-300 mb-1">💡 چرا اهمیت دارد / اقدام امروز:</p>
-                        <p class="text-xs text-slate-300">قیمت‌گذاری مبتنی بر ارزش مصرفی واقعی، ریسک مالی پذیرش هوش مصنوعی را برای سازمان‌های بزرگ به حداقل می‌رساند.</p>
+                    <div class="p-3 bg-emerald-950/20 border border-emerald-500/20 rounded-xl">
+                        <span class="text-xs font-bold text-emerald-400 block mb-1">🚀 اقدام امروز برای استارتاپ شما:</span>
+                        <p class="text-xs text-gray-300 leading-relaxed">ساختار فاکتورورینگ اشتراکی خود را به مدل‌های مبتنی بر مصرف توکن یا کامپیوت خرد ارتقا دهید تا مشتریان سازمانی بدون دغدغه ریسک مالی جذب شوند.</p>
                     </div>
-                    <a href="https://openai.com/enterprise-pricing-2026-12-16" target="_blank" class="inline-flex items-center text-xs text-indigo-400 hover:text-indigo-300 font-medium transition">
-                        مشاهده منبع اصلی
-                        <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </a>
+                    <div class="flex justify-between items-center pt-2 text-xs text-gray-500">
+                        <span>منبع: OpenAI Enterprise Blog</span>
+                        <a href="https://openai.com/enterprise-pricing-2026-12-16" target="_blank" class="text-blue-400 hover:underline flex items-center gap-1">مشاهده منبع اصلی &larr;</a>
+                    </div>
                 </div>
             </div>
 
-            <!-- Card 2 -->
-            <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 shadow-xl hover:border-slate-700 transition duration-300 flex flex-col justify-between">
+            <!-- Card 2: Meta -->
+            <div class="glass-card rounded-2xl p-6 glow-effect transition-all duration-300 flex flex-col justify-between">
                 <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-purple-500/10 text-purple-400 border border-purple-500/20">
-                            cloud-infrastructure-shifts
-                        </span>
-                        <div class="flex items-center text-amber-400 text-sm">
-                            ★★★★★
+                    <div class="flex justify-between items-start gap-4 mb-4">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-lg text-xs font-semibold badge-infrastructure mb-2">زیرساخت ابری و لبه</span>
+                            <h3 class="text-xl font-bold text-white">Meta</h3>
+                        </div>
+                        <div class="flex items-center text-amber-400 text-xs gap-1 bg-dark-800 px-2.5 py-1 rounded-lg border border-gray-700">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                            <span class="text-gray-400 ml-1">(5/5)</span>
                         </div>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Meta</h3>
-                    <p class="text-xs text-indigo-400 font-medium mb-4">منبع: Meta Engineering (کیفیت: ۵ ستاره)</p>
-                    
-                    <div class="space-y-3 text-sm text-slate-300 mb-6">
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                            <span class="font-semibold text-slate-200">مسئله:</span> تاخیر بالا و هزینه‌های سرسام‌آور پهنای باند در پردازش مدل‌های سنگین بینایی ماشین و واقعیت افزوده در دیتاسنترهای مرکزی.
+
+                    <!-- Problem & Hypothesis -->
+                    <div class="space-y-3 mb-6 text-sm">
+                        <div class="bg-dark-800/60 p-3.5 rounded-xl border border-gray-800">
+                            <span class="text-red-400 font-semibold block mb-1">مسئله اصلی:</span>
+                            <p class="text-gray-300 leading-relaxed">تاخیر بالا و هزینه‌های سرسام‌آور پهنای باند در پردازش مدل‌های سنگین بینایی ماشین و واقعیت افزوده در دیتاسنترهای مرکزی.</p>
                         </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                            <span class="font-semibold text-slate-200">فرضیه:</span> توزیع و اجرای مدل‌های سبک‌شده در لبه شبکه (Edge Nodes) تاخیر را حذف و هزینه‌های زیرساختی را به شدت کاهش می‌دهد.
+                        <div class="bg-dark-800/60 p-3.5 rounded-xl border border-gray-800">
+                            <span class="text-blue-400 font-semibold block mb-1">فرضیه استراتژیک:</span>
+                            <p class="text-gray-300 leading-relaxed">توزیع و اجرای مدل‌های سبک‌شده در لبه شبکه (Edge Nodes) تاخیر را حذف و هزینه‌های زیرساختی را به شدت کاهش می‌دهد.</p>
                         </div>
-                        <div class="bg-slate-950/50 p-3 rounded-xl border border-slate-800/60">
-                            <span class="font-semibold text-slate-200">اقدام عملی:</span> مهاجرت پردازش‌های بلادرنگ بینایی به نودهای لبه توزیع‌شده با استفاده از مدل‌های بهینه‌سازی شده موبایل.
+                    </div>
+
+                    <!-- Action & Outcome -->
+                    <div class="border-t border-gray-800/80 pt-4 mb-6 space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">اقدام اجرایی:</span>
+                            <span class="text-gray-200 font-medium text-left">مهاجرت پردازش‌ها به نودهای لبه با مدل‌های بهینه</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">متریک ارزیابی:</span>
+                            <span class="text-gray-200 font-medium text-left">کاهش تاخیر پاسخ‌دهی و هزینه پهنای باند</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-400">نتیجه نهایی:</span>
+                            <span class="text-emerald-400 font-medium text-left">بهبود ۴۵ درصدی سرعت و کاهش چشمگیر هزینه‌ها</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="border-t border-slate-800 pt-4 space-y-3">
-                    <div class="flex items-center justify-between text-xs">
-                        <span class="text-slate-400">متریک کلیدی:</span>
-                        <span class="text-emerald-400 font-medium">کاهش تاخیر پاسخ‌دهی (Latency) و هزینه‌های پهنای باند دیتاسنتر</span>
+                <!-- Insights & Recommendations -->
+                <div class="space-y-3 pt-4 border-t border-gray-800">
+                    <div class="p-3 bg-blue-950/20 border border-blue-500/20 rounded-xl">
+                        <span class="text-xs font-bold text-blue-400 block mb-1">💡 چرا اهمیت دارد:</span>
+                        <p class="text-xs text-gray-300 leading-relaxed">انتقال پردازش به لبه شبکه، کلید اصلی مقیاس‌پذیری اپلیکیشن‌های بلادرنگ و نسل جدید تعاملات کاربری است.</p>
                     </div>
-                    <div class="bg-indigo-950/40 border border-indigo-500/20 p-3 rounded-xl">
-                        <p class="text-xs font-semibold text-indigo-300 mb-1">💡 چرا اهمیت دارد / اقدام امروز:</p>
-                        <p class="text-xs text-slate-300">انتقال پردازش به لبه شبکه، کلید اصلی مقیاس‌پذیری اپلیکیشن‌های بلادرنگ و نسل جدید تعاملات کاربری است.</p>
+                    <div class="p-3 bg-emerald-950/20 border border-emerald-500/20 rounded-xl">
+                        <span class="text-xs font-bold text-emerald-400 block mb-1">🚀 اقدام امروز برای استارتاپ شما:</span>
+                        <p class="text-xs text-gray-300 leading-relaxed">بخش‌های پردازشی سنگین یا مدل‌های سبک هوش مصنوعی خود را به CDNها و لبه شبکه منتقل کنید تا وابستگی به سرور مرکزی کاهش یابد.</p>
                     </div>
-                    <a href="https://engineering.fb.com/edge-ai-shift-2026-12-16" target="_blank" class="inline-flex items-center text-xs text-indigo-400 hover:text-indigo-300 font-medium transition">
-                        مشاهده منبع اصلی
-                        <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </a>
+                    <div class="flex justify-between items-center pt-2 text-xs text-gray-500">
+                        <span>منبع: Meta Engineering</span>
+                        <a href="https://engineering.fb.com/edge-ai-shift-2026-12-16" target="_blank" class="text-blue-400 hover:underline flex items-center gap-1">مشاهده منبع اصلی &larr;</a>
+                    </div>
                 </div>
             </div>
+
         </div>
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-slate-800 mt-20 py-8 text-center text-xs text-slate-500">
-        <p>طراحی شده برای تحلیلگران استراتژی محصول و معماران زیرساخت SaaS | تمامی حقوق محفوظ است.</p>
+    <footer class="border-t border-gray-800 mt-20 py-8 bg-dark-900 text-center text-gray-500 text-xs">
+        <p>تمامی حقوق محفوظ است. سامانه هوشمند رصد و تحلیل استراتژی SaaS | دسامبر ۲۰۲۶</p>
     </footer>
+
 </body>
 </html>

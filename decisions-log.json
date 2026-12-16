@@ -5854,5 +5854,33 @@
     "source_name": "Meta Engineering",
     "source_url": "https://engineering.fb.com/edge-ai-shift-2026-12-16",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-16",
+    "company": "OpenAI",
+    "category": "pricing-model-change",
+    "problem": "عدم انطباق مدل‌های اشتراک ثابت با نوسانات شدید پردازشی و درخواست‌های سنگین سازمانی در مقیاس بالا.",
+    "hypothesis": "ارائه ساختار قیمت‌گذاری شناور مبتنی بر ردیابی بلادرنگ پیچیدگی پرامپت‌ها، نرخ بازگشت سرمایه مشتریان سازمانی را تضمین می‌کند.",
+    "experiment_or_action": "راه‌اندازی پلن‌های اختصاصی شناور با قابلیت تسویه پویا بر اساس بار محاسباتی واقعی (Dynamic Compute Pricing).",
+    "metric_tracked": "نرخ ریزش مشتریان سازمانی و افزایش درآمد خالص حفظ شده (NRR).",
+    "decision_outcome": "توسعه موفق قراردادهای سازمانی بزرگ و رضایت حداکثری مشتریان از شفافیت هزینه‌ها.",
+    "core_lesson": "قیمت‌گذاری مبتنی بر ارزش مصرفی واقعی، ریسک مالی پذیرش هوش مصنوعی را برای سازمان‌های بزرگ به حداقل می‌رساند.",
+    "source_name": "OpenAI Enterprise Blog",
+    "source_url": "https://openai.com/enterprise-pricing-2026-12-16",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-16",
+    "company": "Meta",
+    "category": "cloud-infrastructure-shifts",
+    "problem": "تاخیر بالا و هزینه‌های سرسام‌آور پهنای باند در پردازش مدل‌های سنگین بینایی ماشین و واقعیت افزوده در دیتاسنترهای مرکزی.",
+    "hypothesis": "توزیع و اجرای مدل‌های سبک‌شده در لبه شبکه (Edge Nodes) تاخیر را حذف و هزینه‌های زیرساختی را به شدت کاهش می‌دهد.",
+    "experiment_or_action": "مهاجرت پردازش‌های بلادرنگ بینایی به نودهای لبه توزیع‌شده با استفاده از مدل‌های بهینه‌سازی شده موبایل.",
+    "metric_tracked": "کاهش تاخیر پاسخ‌دهی (Latency) و هزینه‌های پهنای باند دیتاسنتر.",
+    "decision_outcome": "بهبود ۴۵ درصدی سرعت پردازش لبه و کاهش چشمگیر هزینه‌های زیرساختی ابری.",
+    "core_lesson": "انتقال پردازش به لبه شبکه، کلید اصلی مقیاس‌پذیری اپلیکیشن‌های بلادرنگ و نسل جدید تعاملات کاربری است.",
+    "source_name": "Meta Engineering",
+    "source_url": "https://engineering.fb.com/edge-ai-shift-2026-12-16",
+    "source_quality_stars": 5
   }
 ]
