@@ -5980,5 +5980,33 @@
     "source_name": "Airbnb Newsroom",
     "source_url": "https://news.airbnb.com/ai-concierge-2026-12-22",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-23",
+    "company": "Stripe",
+    "category": "pricing-model-change",
+    "problem": "حجم بالای تراکنش‌های خرد و خودکار انجام‌شده توسط عامل‌های هوش مصنوعی که ساختارهای سنتی درگاه پرداخت را ناکارآمد و پرهزینه کرده بود.",
+    "hypothesis": "ارائه پروتکل پرداخت بومی ویژه عامل‌های هوش مصنوعی (AI Agent Billing) سرعت تسویه را افزایش داده و جریان درآمدی جدیدی خلق می‌کند.",
+    "experiment_or_action": "راه‌اندازی APIهای اختصاصی تسویه خرد و ارکستراسیون مالی خودکار ویژه عامل‌های نرم‌افزاری خودمختار.",
+    "metric_tracked": "نرخ موفقیت تراکنش‌های ایجنتیک و حجم پردازش خرد.",
+    "decision_outcome": "جذب رهبری بازار در پرداخت‌های خودکار ماشین‌به‌ماشین.",
+    "core_lesson": "با گسترش اقتصاد عامل‌های هوش مصنوعی، زیرساخت‌های مالی باید از پایه برای تراکنش‌های بلادرنگ و غیرانسانی بازطراحی شوند.",
+    "source_name": "Stripe Engineering Blog",
+    "source_url": "https://stripe.com/blog/agent-payments-2026-12-23",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-23",
+    "company": "Shopify",
+    "category": "ai-integration",
+    "problem": "ریزش سبد خرید در فروشگاه‌های آنلاین بزرگ به دلیل پیچیدگی گزینه‌های ارسال و تطبیق نیازمندی‌های خاص مشتریان.",
+    "hypothesis": "جایگزینی فیلترهای سنتی جستجوی کالا با مشاور خرید عامل‌محور در لبه شبکه، اصطکاک خرید را به صفر می‌رساند.",
+    "experiment_or_action": "توسعه و استقرار دستیار خرید هوشمند مکالمه‌گر روی پورتال‌های فروشگاهی با قابلیت شخصی‌سازی بلادرنگ موجودی انبار.",
+    "metric_tracked": "نرخ تبدیل بازدیدکننده به خریدار نهایی (Conversion Rate).",
+    "decision_outcome": "جهش معنی‌دار در فروش فروشگاه‌های مجهز به دستیار هوش مصنوعی.",
+    "core_lesson": "در تجارت الکترونیک مدرن، تعامل محاوره‌ای هوشمند جایگزین قطعی کاتالوگ‌ها و صفحات دسته‌بندی سنتی شده است.",
+    "source_name": "Shopify Engineering",
+    "source_url": "https://shopify.engineering/ai-shopping-assistant-2026-12-23",
+    "source_quality_stars": 5
   }
 ]

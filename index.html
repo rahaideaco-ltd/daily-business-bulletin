@@ -3,278 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>داشبورد استراتژی محصول و زیرساخت SaaS | ۲۲ دسامبر ۲۰۲۶</title>
+    <title>داشبورد استراتژی محصول و زیرساخت SaaS | تحلیل‌گر ارشد</title>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-main: #0b0f19;
-            --bg-card: #111827;
-            --bg-glass: rgba(17, 24, 39, 0.7);
-            --border-color: rgba(255, 255, 255, 0.08);
-            --text-main: #f9fafb;
-            --text-muted: #9ca3af;
-            --accent-primary: #6366f1;
-            --accent-glow: rgba(99, 102, 241, 0.3);
-            --badge-pricing: #10b981;
-            --badge-infra: #3b82f6;
-            --badge-pivot: #f59e0b;
-            --badge-ai: #ec4899;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Vazirmatn', sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-main);
-            color: var(--text-main);
-            min-height: 100vh;
-            padding: 2rem 1rem;
-            background-image: 
-                radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.08) 0%, transparent 40%),
-                radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.06) 0%, transparent 40%);
-        }
-
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 3rem;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 2rem;
-        }
-
-        .date-badge {
-            display: inline-block;
-            background: rgba(99, 102, 241, 0.15);
-            color: #818cf8;
-            padding: 0.35rem 1rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            border: 1px solid rgba(99, 102, 241, 0.3);
-        }
-
-        h1 {
-            font-size: 2.25rem;
-            font-weight: 800;
-            margin-bottom: 0.55rem;
-            background: linear-gradient(135deg, #fff 0%, #9ca3af 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        p.subtitle {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
-            gap: 1.75rem;
-        }
-
-        .card {
-            background: var(--bg-glass);
-            backdrop-filter: blur(12px);
-            border: 1px solid var(--border-color);
-            border-radius: 1.25rem;
-            padding: 1.75rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .card:hover {
-            transform: translateY(-4px);
-            border-color: rgba(99, 102, 241, 0.4);
-            box-shadow: 0 12px 30px var(--accent-glow);
-        }
-
-        .card-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 1.25rem;
-        }
-
-        .company-name {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: #fff;
-        }
-
-        .category-badge {
-            font-size: 0.75rem;
-            font-weight: 600;
-            padding: 0.25rem 0.75rem;
-            border-radius: 6px;
-            text-transform: uppercase;
-        }
-
-        .cat-pricing-model-change { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
-        .cat-cloud-infrastructure-shifts { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
-        .cat-product-pivot { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
-        .cat-ai-integration { background: rgba(236, 72, 153, 0.15); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.3); }
-
-        .section-block {
-            margin-bottom: 1rem;
-        }
-
-        .section-title {
-            font-size: 0.8rem;
-            font-weight: 700;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            margin-bottom: 0.3rem;
-            letter-spacing: 0.5px;
-        }
-
-        .section-content {
-            font-size: 0.95rem;
-            line-height: 1.6;
-            color: #d1d5db;
-        }
-
-        .highlight-box {
-            background: rgba(99, 102, 241, 0.08);
-            border-right: 3px solid var(--accent-primary);
-            padding: 0.85rem 1rem;
-            border-radius: 0.5rem;
-            margin: 1rem 0;
-        }
-
-        .highlight-box .section-title {
-            color: #818cf8;
-        }
-
-        .card-footer {
-            margin-top: 1.5rem;
-            padding-top: 1rem;
-            border-top: 1px solid var(--border-color);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .stars {
-            color: #fbbf24;
-            font-size: 0.9rem;
-            letter-spacing: 2px;
-        }
-
-        .source-link {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        .source-link:hover {
-            color: #fff;
-            text-decoration: underline;
-        }
-
-        @media (max-width: 768px) {
-            .grid {
-                grid-template-columns: 1fr;
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            950: '#0a0f1d',
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155'
+                        },
+                        accent: {
+                            500: '#6366f1',
+                            600: '#4f46e5'
+                        }
+                    }
+                }
             }
-            h1 { font-size: 1.75rem; }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0f1d;
+            color: #f8fafc;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
         }
     </style>
 </head>
-<body>
-    <div class="container">
-        <header>
-            <div class="date-badge">📅 بروزرسانی زنده: ۲۲ دسامبر ۲۰۲۶</div>
-            <h1>دیده‌بان استراتژی محصول و زیرساخت SaaS</h1>
-            <p class="subtitle">رصد تخصصی، کالبدشکافی و تحلیل تصمیمات فنی و بیزینسی پیشتازان تکنولوژی دنیا</p>
+<body class="min-h-screen p-4 md:p-8">
+    <div class="max-w-7xl mx-auto space-y-8">
+        
+        <!-- هدر داشبورد -->
+        <header class="glass-card rounded-2xl p-6 md:p-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 shadow-2xl">
+            <div>
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="px-3 py-1 bg-indigo-500/20 text-indigo-400 rounded-full text-xs font-semibold tracking-wide border border-indigo-500/30">گزارش زنده استراتژیک</span>
+                    <span class="text-slate-400 text-sm">تاریخ: ۲۳ آذر ۱۴۰۵ (۲۰۲۶-۱۲-۲۳)</span>
+                </div>
+                <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight text-white">تحلیل‌گر ارشد استراتژی محصول و زیرساخت SaaS</h1>
+                <p class="text-slate-400 text-sm mt-1">رصد لحظه‌ای، کالبدشکافی تصمیمات معماری و بیزینسی پیشتازان تکنولوژی دنیا</p>
+            </div>
+            <div class="flex items-center gap-4 bg-slate-800/80 px-4 py-3 rounded-xl border border-slate-700">
+                <div class="w-3 h-3 rounded-full bg-emerald-500 animate-pulse"></div>
+                <div class="text-xs">
+                    <span class="text-slate-400 block">وضعیت سیستم:</span>
+                    <span class="font-bold text-emerald-400">به‌روز و فعال (Real-time Sync)</span>
+                </div>
+            </div>
         </header>
 
-        <div class="grid">
-            <!-- Uber Card -->
-            <div class="card">
+        <!-- محتوای اصلی / گرید تحلیل‌ها -->
+        <main class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            
+            <!-- تحلیل Stripe -->
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6 hover:border-indigo-500/50 transition-all duration-300">
                 <div>
-                    <div class="card-header">
-                        <span class="company-name">Uber</span>
-                        <span class="category-badge cat-cloud-infrastructure-shifts">Cloud Infrastructure</span>
-                    </div>
-                    
-                    <div class="section-block">
-                        <div class="section-title">مسئله اصلی</div>
-                        <div class="section-content">افزایش تاخیر و هزینه‌های کلان پردازش الگوریتم‌های قیمت‌گذاری پویا و تطبیق سفر در دیتاسنترهای مرکزی برای ناوگان فعال شهری.</div>
-                    </div>
-
-                    <div class="section-block">
-                        <div class="section-title">فرضیه استراتژیک</div>
-                        <div class="section-content">انتقال مدل‌های پیش‌بینی تقاضا و روتینگ به گره‌های لبه (Edge Nodes) و زیرساخت خودروها، تأخیر تصمیم‌گیری را خنثی کرده و هزینه‌های ترابرد ابری را کاهش می‌دهد.</div>
+                    <div class="flex justify-between items-start gap-4 mb-4">
+                        <div>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-purple-500/20 text-purple-300 border border-purple-500/30 font-medium">pricing-model-change</span>
+                            <h2 class="text-xl font-bold text-white mt-2">Stripe</h2>
+                        </div>
+                        <div class="flex items-center text-amber-400 text-sm bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20">
+                            ★★★★★ <span class="text-xs text-slate-300 mr-1.5">(۵/۵)</span>
+                        </div>
                     </div>
 
-                    <div class="section-block">
-                        <div class="section-title">اقدام عملی</div>
-                        <div class="section-content">استقرار مدل‌های سبک‌سازی شده ماشین لرنینگ روی نودهای محلی و لبه شبکه به همراه ارکستراسیون غیرمتمرکز سفرهای شهری.</div>
-                    </div>
-
-                    <div class="highlight-box">
-                        <div class="section-title">درس‌آموخته جهانی برای استارتاپ‌ها</div>
-                        <div class="section-content">در سرویس‌های بلادرنگ بزرگ، وابستگی مطلق به ابر مرکزی مقیاس‌پذیر نیست؛ محاسبات باید به لبه شبکه منتقل شوند.</div>
+                    <div class="space-y-4 text-sm text-slate-300">
+                        <div>
+                            <strong class="text-indigo-400 block mb-1">مسئله کلیدی:</strong>
+                            <p class="leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800">حجم بالای تراکنش‌های خرد و خودکار انجام‌شده توسط عامل‌های هوش مصنوعی که ساختارهای سنتی درگاه پرداخت را ناکارآمد و پرهزینه کرده بود.</p>
+                        </div>
+                        <div>
+                            <strong class="text-indigo-400 block mb-1">فرضیه استراتژیک:</strong>
+                            <p class="leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800">ارائه پروتکل پرداخت بومی ویژه عامل‌های هوش مصنوعی (AI Agent Billing) سرعت تسویه را افزایش داده و جریان درآمدی جدیدی خلق می‌کند.</p>
+                        </div>
+                        <div>
+                            <strong class="text-indigo-400 block mb-1">اقدام عملی / آزمایش:</strong>
+                            <p class="leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800">راه‌اندازی APIهای اختصاصی تسویه خرد و ارکستراسیون مالی خودکار ویژه عامل‌های نرم‌افزاری خودمختار.</p>
+                        </div>
                     </div>
                 </div>
 
-                <div class="card-footer">
-                    <div class="stars">★★★★★</div>
-                    <a href="https://eng.uber.com/edge-pricing-2026-12-22" target="_blank" class="source-link">Uber
- Engineering Blog ↗</a>
+                <div class="border-t border-slate-800 pt-4 space-y-3">
+                    <div class="flex justify-between text-xs">
+                        <span class="text-slate-400">متریک رصد شده:</span>
+                        <span class="text-slate-200 font-medium">نرخ موفقیت تراکنش‌های ایجنتیک و حجم پردازش خرد</span>
+                    </div>
+                    <div class="flex justify-between text-xs">
+                        <span class="text-slate-400">نتیجه تصمیم:</span>
+                        <span class="text-emerald-400 font-medium">جذب رهبری بازار در پرداخت‌های خودکار ماشین‌به‌ماشین</span>
+                    </div>
+                    <div class="bg-indigo-950/40 p-3 rounded-xl border border-indigo-500/20 text-xs">
+                        <strong class="text-indigo-300 block mb-1">چرا اهمیت دارد و درس‌آموخته:</strong>
+                        <p class="text-slate-300">با گسترش اقتصاد عامل‌های هوش مصنوعی، زیرساخت‌های مالی باید از پایه برای تراکنش‌های بلادرنگ و غیرانسانی بازطراحی شوند.</p>
+                    </div>
+                    <div class="flex justify-between items-center pt-2">
+                        <a href="https://stripe.com/blog/agent-payments-2026-12-23" target="_blank" class="text-xs text-indigo-400 hover:underline flex items-center gap-1">
+                            منبع: Stripe Engineering Blog ↗
+                        </a>
+                        <span class="text-xs bg-slate-800 text-emerald-400 px-2 py-0.5 rounded">اقدام امروز: پیاده‌سازی API تسویه خرد</span>
+                    </div>
                 </div>
             </div>
 
-            <!-- Airbnb Card -->
-            <div class="card">
+            <!-- تحلیل Shopify -->
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6 hover:border-indigo-500/50 transition-all duration-300">
                 <div>
-                    <div class="card-header">
-                        <span class="company-name">Airbnb</span>
-                        <span class="category-badge cat-ai-integration">AI Integration</span>
-                    </div>
-                    
-                    <div class="section-block">
-                        <div class="section-title">مسئله اصلی</div>
-                        <div class="section-content">اصطکاک بالا در فرآیند جستجو و رزرو اقامتگاه‌های پیچیده برای مسافران با نیازهای خاص و سناریوهای چندمرحله‌ای سفر.</div>
-                    </div>
-
-                    <div class="section-block">
-                        <div class="section-title">فرضیه استراتژیک</div>
-                        <div class="section-content">تبدیل رابط کاربری سنتی به یک دستیار هوش مصنوعی مکالمه‌ای و عامل‌محور، نرخ تبدیل رزروهای اختصاصی را به‌طور چشمگیری جهش می‌دهد.</div>
+                    <div class="flex justify-between items-start gap-4 mb-4">
+                        <div>
+                            <span class="text-xs px-2.5 py-1 rounded-md bg-blue-500/20 text-blue-300 border border-blue-500/30 font-medium">ai-integration</span>
+                            <h2 class="text-xl font-bold text-white mt-2">Shopify</h2>
+                        </div>
+                        <div class="flex items-center text-amber-400 text-sm bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20">
+                            ★★★★★ <span class="text-xs text-slate-300 mr-1.5">(۵/۵)</span>
+                        </div>
                     </div>
 
-                    <div class="section-block">
-                        <div class="section-title">اقدام عملی</div>
-                        <div class="section-content">رونمایی از موتور برنامه‌ریزی سفر مبتنی بر عامل‌های هوش مصنوعی مکالمه‌گر با قابلیت ارکستراسیون کامل جزئیات سفر.</div>
-                    </div>
-
-                    <div class="highlight-box">
-                        <div class="section-title">درس‌آموخته جهانی برای استارتاپ‌ها</div>
-                        <div class="section-content">رابط کاربری آینده فرم‌های فیلتر سنتی نیستند؛ عامل‌های مکالمه‌گر هوشمند هدایت‌گر اصلی کاربران در پلتفرم‌ها خواهند بود.</div>
+                    <div class="space-y-4 text-sm text-slate-300">
+                        <div>
+                            <strong class="text-indigo-400 block mb-1">مسئله کلیدی:</strong>
+                            <p class="leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800">ریزش سبد خرید در فروشگاه‌های آنلاین بزرگ به دلیل پیچیدگی گزینه‌های ارسال و تطبیق نیازمندی‌های خاص مشتریان.</p>
+                        </div>
+                        <div>
+                            <strong class="text-indigo-400 block mb-1">فرضیه استراتژیک:</strong>
+                            <p class="leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800">جایگزینی فیلترهای سنتی جستجوی کالا با مشاور خرید عامل‌محور در لبه شبکه، اصطکاک خرید را به صفر می‌رساند.</p>
+                        </div>
+                        <div>
+                            <strong class="text-indigo-400 block mb-1">اقدام عملی / آزمایش:</strong>
+                            <p class="leading-relaxed bg-slate-900/50 p-3 rounded-xl border border-slate-800">توسعه و استقرار دستیار خرید هوشمند مکالمه‌گر روی پورتال‌های فروشگاهی با قابلیت شخصی‌سازی بلادرنگ موجودی انبار.</p>
+                        </div>
                     </div>
                 </div>
 
-                <div class="card-footer">
-                    <div class="stars">★★★★★</div>
-                    <a href="https://news.airbnb.com/ai-concierge-2026-12-22" target="_blank" class="source-link">Airbnb Newsroom ↗</a>
+                <div class="border-t border-slate-800 pt-4 space-y-3">
+                    <div class="flex justify-between text-xs">
+                        <span class="text-slate-400">متریک رصد شده:</span>
+                        <span class="text-slate-200 font-medium">نرخ تبدیل بازدیدکننده به خریدار نهایی (Conversion Rate)</span>
+                    </div>
+                    <div class="flex justify-between text-xs">
+                        <span class="text-slate-400">نتیجه تصمیم:</span>
+                        <span class="text-emerald-400 font-medium">جهش معنی‌دار در فروش فروشگاه‌های مجهز به دستیار هوش مصنوعی</span>
+                    </div>
+                    <div class="bg-indigo-950/40 p-3 rounded-xl border border-indigo-500/20 text-xs">
+                        <strong class="text-indigo-300 block mb-1">چرا اهمیت دارد و درس‌آموخته:</strong>
+                        <p class="text-slate-300">در تجارت الکترونیک مدرن، تعامل محاوره‌ای هوشمند جایگزین قطعی کاتالوگ‌هایستا و صفحات دسته‌بندی سنتی شده است.</p>
+                    </div>
+                    <div class="flex justify-between items-center pt-2">
+                        <a href="https://shopify.engineering/ai-shopping-assistant-2026-12-23" target="_blank" class="text-xs text-indigo-400 hover:underline flex items-center gap-1">
+                            منبع: Shopify Engineering ↗
+                        </a>
+                        <span class="text-xs bg-slate-800 text-emerald-400 px-2 py-0.5 rounded">اقدام امروز: بهینه‌سازی کاتالوگ برای عامل‌ها</span>
+                    </div>
                 </div>
             </div>
-        </div>
+
+        </main>
+
+        <!-- فوتر -->
+        <footer class="text-center text-xs text-slate-500 pt-6 border-t border-slate-800/80">
+            مستندات استراتژیک سیستم خودکار رصد فناوری | طراحی شده برای استارتاپ‌های مقیاس‌پذیر SaaS و هوش مصنوعی
+        </footer>
+
     </div>
 </body>
 </html>
