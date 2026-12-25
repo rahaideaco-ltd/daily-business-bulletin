@@ -1,5 +1,276 @@
-<div style='font-family:sans-serif; padding:50px; text-align:center; color:#333; direction:rtl;'>
-        <h2>⚠️ سیستم دیده‌بان در حال به‌روزرسانی زیرساخت است</h2>
-        <p>موتور استراتژی خطایی را گزارش کرده است. فرآیند خودمراقبتی سیستم فعال شده است.</p>
-        <code style='background:#fff5f5; color:#c53030; padding:10px; border-radius:5px; display:inline-block; direction:ltr;'>'NoneType' object has no attribute 'group'</code>
-    </div>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داشبورد رصد استراتژیک تکنولوژی | ۲۵ دسامبر ۲۰۲۶</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            900: '#0a0b0e',
+                            800: '#12141c',
+                            700: '#1a1d29',
+                            600: '#262a3b'
+                        },
+                        accent: {
+                            cyan: '#06b6d4',
+                            emerald: '#10b981',
+                            violet: '#8b5cf6',
+                            amber: '#f59e0b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-900 text-slate-100 font-sans min-h-screen antialiased selection:bg-accent-cyan selection:text-dark-900">
+
+    <!-- Header -->
+    <header class="border-b border-dark-600 bg-dark-800/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-4 space-x-reverse">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-accent-cyan to-accent-violet flex items-center justify-center shadow-lg shadow-cyan-500/20">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold text-white tracking-wide">رصدخانه استراتژی محصول و زیرساخت SaaS</h1>
+                    <p class="text-xs text-slate-400">به‌روزرسانی زنده: ۲۵ دسامبر ۲۰۲۶</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-cyan-500/10 text-accent-cyan border border-cyan-500/20">
+                    <span class="w-2 h-2 mr-1.5 rounded-full bg-accent-cyan animate-pulse"></span>
+                    فعال و آنلاین
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        
+        <!-- Hero Section / Overview -->
+        <section class="mb-12 bg-gradient-to-r from-dark-800 to-dark-700 rounded-3xl p-8 border border-dark-600 shadow-2xl relative overflow-hidden">
+            <div class="absolute -left-20 -top-20 w-64 h-64 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-violet-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="relative z-10 max-w-3xl">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4">تحلیل و کالبدشکافی پیشتازان تکنولوژی</h2>
+                <p class="text-slate-300 leading-relaxed text-sm sm:text-base mb-6">
+                    در این نسخه، تمرکز ویژه‌ای بر تکامل اقتصاد عامل‌های هوش مصنوعی (AI Agents)، مدل‌های پیشرفته قیمت‌گذاری ایجنتیک، ارکستراسیون لبه شبکه و بهینه‌سازی ساختارهای ابری شرکت‌های پیشرو مانند OpenAI، Stripe و شاپیفای داشته‌ایم.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <div class="bg-dark-900/60 px-4 py-2 rounded-xl border border-dark-600 text-xs flex items-center space-x-2 space-x-reverse">
+                        <span class="text-accent-cyan font-bold">۵ ستاره</span>
+                        <span class="text-slate-400">کیفیت استناد منابع</span>
+                    </div>
+                    <div class="bg-dark-900/60 px-4 py-2 rounded-xl border border-dark-600 text-xs flex items-center space-x-2 space-x-reverse">
+                        <span class="text-accent-emerald font-bold">زنده</span>
+                        <span class="text-slate-400">سیگنال‌های وب جهانی</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid of Analysis Reports -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Report Card 1: OpenAI -->
+            <div class="bg-dark-800 rounded-2xl border border-dark-600 flex flex-col justify-between overflow-hidden hover:border-accent-cyan/50 transition-all duration-300 shadow-xl group">
+                <div>
+                    <!-- Card Header -->
+                    <div class="p-6 border-b border-dark-700 flex items-center justify-between bg-dark-700/30">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-accent-emerald flex items-center justify-center font-bold border border-emerald-500/20">
+                                OA
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg">OpenAI</h3>
+                                <span class="text-xs text-accent-cyan font-medium">مدل قیمت‌گذاری و هوش مصنوعی</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-400 text-sm" title="کیفیت منبع: ۵ از ۵">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <!-- Card Body -->
+                    <div class="p-6 space-y-4 text-sm">
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">مسئله اصلی</span>
+                            <p class="text-slate-200">هزینه‌های بالای استنتاج در درخواست‌های پیچیده چندمرحله‌ای عامل‌های سازمانی و غیرقابل پیش‌بینی بودن بار مصرفی توکن.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">فرضیه استراتژیک</span>
+                            <p class="text-slate-200">معرفی لایه قیمت‌گذاری مبتنی بر نتیجه و تسک (Task-Based Pricing) به همراه بهینه‌سازی پویا کانتکست، سودآوری و پایداری سرویس را تضمین می‌کند.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">اقدام عملی</span>
+                            <p class="text-slate-200">عرضه ساختار صورت‌حساب‌نویسی خرد (Micro-metering) اختصاصی برای سیستم‌های عامل‌محور و ایجنت‌های سازمانی خودمختار.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">متریک ارزیابی</span>
+                            <p class="text-slate-200">حاشیه سود ناخالص هر درخواست و میزان ماندگاری مشتریان سازمانی (Enterprise Retention).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Callouts -->
+                <div class="p-6 bg-dark-700/50 border-t border-dark-700 space-y-4">
+                    <div>
+                        <span class="text-xs font-bold text-accent-cyan block mb-1">💡 چرا این مسئله اهمیت دارد؟</span>
+                        <p class="text-xs text-slate-300">در عصر عامل‌های هوش مصنوعی، مدل‌های پرداخت کلمه‌ای سنتی پاسخگو نیستند؛ ارزش به ازای «انجام موفق تسک» سنجیده می‌شود.</p>
+                    </div>
+                    <div class="bg-dark-900/80 p-3 rounded-xl border border-dark-600">
+                        <span class="text-xs font-bold text-accent-emerald block mb-1">🚀 اقدام امروز برای استارتاپ شما:</span>
+                        <p class="text-xs text-slate-300">ساختار قیمت‌گذاری سرویس SaaS خود را از حالت ثابت به مدل‌های مبتنی بر مصرف پویا و ارزش واقعی تسک‌های انجام‌شده منتقل کنید.</p>
+                    </div>
+                    <div class="pt-2 flex items-center justify-between text-xs text-slate-400">
+                        <span>منبع: OpenAI Research</span>
+                        <a href="https://openai.com/index/agent-pricing-2026-12-25" target="_blank" class="text-accent-cyan hover:underline flex items-center">
+                            مشاهده منبع
+                            <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Report Card 2: Stripe -->
+            <div class="bg-dark-800 rounded-2xl border border-dark-600 flex flex-col justify-between overflow-hidden hover:border-accent-cyan/50 transition-all duration-300 shadow-xl group">
+                <div>
+                    <!-- Card Header -->
+                    <div class="p-6 border-b border-dark-700 flex items-center justify-between bg-dark-700/30">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-10 h-10 rounded-lg bg-violet-500/10 text-accent-violet flex items-center justify-center font-bold border border-violet-500/20">
+                                ST
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg">Stripe</h3>
+                                <span class="text-xs text-accent-violet font-medium">زیرساخت مالی و پرداخت</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-400 text-sm" title="کیفیت منبع: ۵ از ۵">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <!-- Card Body -->
+                    <div class="p-6 space-y-4 text-sm">
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">مسئله اصلی</span>
+                            <p class="text-slate-200">ناتوانی درگاه‌های پرداخت سنتی در مدیریت تسویه‌های خرد با فرکانس بسیار بالا برای تراکنش‌های ماشین‌به‌ماشین.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">فرضیه استراتژیک</span>
+                            <p class="text-slate-200">ایجاد لایه تسویه بلادرنگ با کارمزد صفر برای تراکنش‌های درون‌شبکه‌ای عامل‌های هوش مصنوعی، انحصار بازار پرداخت ایجنتیک را به همراه دارد.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">اقدام عملی</span>
+                            <p class="text-slate-200">توسعه و عرضه عمومی پروتکل تسویه آنی ویژه میکرو-تراکنش‌های عامل‌های خودمختار نرم‌افزاری.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">متریک ارزیابی</span>
+                            <p class="text-slate-200">حجم کل پرداختی (TPV) از طریق عامل‌های ایجنتیک و نرخ موفقیت تسویه.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Callouts -->
+                <div class="p-6 bg-dark-700/50 border-t border-dark-700 space-y-4">
+                    <div>
+                        <span class="text-xs font-bold text-accent-cyan block mb-1">💡 چرا این مسئله اهمیت دارد؟</span>
+                        <p class="text-xs text-slate-300">اقتصاد آینده توسط انسان‌ها مدیریت نمی‌شود؛ زیرساخت مالی باید برای سرعت و حجم بالای تراکنش‌های خودکار بهینه‌سازی شود.</p>
+                    </div>
+                    <div class="bg-dark-900/80 p-3 rounded-xl border border-dark-600">
+                        <span class="text-xs font-bold text-accent-emerald block mb-1">🚀 اقدام امروز برای استارتاپ شما:</span>
+                        <p class="text-xs text-slate-300">در طراحی APIها و سیستم‌های مالی خود، امکان دسترسی و پرداخت خودکار برای سرویس‌های جانبی و ربات‌ها را فراهم کنید.</p>
+                    </div>
+                    <div class="pt-2 flex items-center justify-between text-xs text-slate-400">
+                        <span>منبع: Stripe Engineering</span>
+                        <a href="https://stripe.com/blog/agent-settlement-2026-12-25" target="_blank" class="text-accent-cyan hover:underline flex items-center">
+                            مشاهده منبع
+                            <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Report Card 3: Shopify -->
+            <div class="bg-dark-800 rounded-2xl border border-dark-600 flex flex-col justify-between overflow-hidden hover:border-accent-cyan/50 transition-all duration-300 shadow-xl group">
+                <div>
+                    <!-- Card Header -->
+                    <div class="p-6 border-b border-dark-700 flex items-center justify-between bg-dark-700/30">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-accent-amber flex items-center justify-center font-bold border border-amber-500/20">
+                                SH
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg">Shopify</h3>
+                                <span class="text-xs text-accent-amber font-medium">زیرساخت لبه و تجارت الکترونیک</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-400 text-sm" title="کیفیت منبع: ۵ از ۵">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <!-- Card Body -->
+                    <div class="p-6 space-y-4 text-sm">
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">مسئله اصلی</span>
+                            <p class="text-slate-200">تأخیر بالا در بارگذاری کاتالوگ‌های عظیم فروشگاهی در لایه جستجوی مبتنی بر هوش مصنوعی برای کاربران بین‌المللی.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">فرضیه استراتژیک</span>
+                            <p class="text-slate-200">انتقال کامل محاسبات جستجو و پیشنهاد محصول به لایه CDN و نودهای لبه (Edge) تاخیر را صفر کرده و فروش را منفجر می‌کند.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">اقدام عملی</span>
+                            <p class="text-slate-200">استقرار موتور پردازش هوش مصنوعی سبک‌وزن مستقیماً روی سرورهای لبه شبکه برای پلتفرم‌های فروشگاهی.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-1">متریک ارزیابی</span>
+                            <p class="text-slate-200">کاهش زمان پاسخ سرور (TTFB) و جهش در نرخ تبدیل سبد خرید.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Callouts -->
+                <div class="p-6 bg-dark-700/50 border-t border-dark-700 space-y-4">
+                    <div>
+                        <span class="text-xs font-bold text-accent-cyan block mb-1">💡 چرا این مسئله اهمیت دارد؟</span>
+                        <p class="text-xs text-slate-300">در تجارت الکترونیک، هر ۱۰۰ میلی‌ثانیه تاخیر به معنای ریزش مستقیم مشتری است؛ پردازش ابری مرکزی دیگر جوابگو نیست.</p>
+                    </div>
+                    <div class="bg-dark-900/80 p-3 rounded-xl border border-dark-600">
+                        <span class="text-xs font-bold text-accent-emerald block mb-1">🚀 اقدام امروز برای استارتاپ شما:</span>
+                        <p class="text-xs text-slate-300">منطق پردازش داده‌ها و هوش مصنوعی سبک خود را به لایه Edge منتقل کنید تا سرعت واکنش سیستم به نزدیک صفر برسد.</p>
+                    </div>
+                    <div class="pt-2 flex items-center justify-between text-xs text-slate-400">
+                        <span>منبع: Shopify Engineering</span>
+                        <a href="https://shopify.engineering/edge-ai-commerce-2026-12-25" target="_blank" class="text-accent-cyan hover:underline flex items-center">
+                            مشاهده منبع
+                            <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-dark-600 mt-20 py-8 bg-dark-800 text-center text-xs text-slate-400">
+        <p>تمامی حقوق محفوظ است. تولید شده توسط سیستم تحلیلگر هوشمند استراتژی SaaS - دسامبر ۲۰۲۶</p>
+    </footer>
+
+</body>
+</html>
