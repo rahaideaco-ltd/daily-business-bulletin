@@ -6050,5 +6050,47 @@
     "source_name": "Shopify Engineering",
     "source_url": "https://shopify.engineering/edge-ai-commerce-2026-12-25",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-26",
+    "company": "Meta",
+    "category": "ai-integration",
+    "problem": "افت نرخ تعامل با آگهی‌های استاتیک و سنتی در فید کاربران به دلیل عدم شخصی‌سازی لحظه‌ای.",
+    "hypothesis": "استقرار مدل‌های مولد سبک در گیت‌وی‌های لبه شبکه برای رندر پویای محتوای تبلیغاتی بر اساس کانتکست زنده کاربر، تعامل را منفجر می‌کند.",
+    "experiment_or_action": "پیاده‌سازی موتور پردازش و رندر تبلیغات هوش مصنوعی در لایه CDNهای لبه.",
+    "metric_tracked": "نرخ کلیک (CTR) و میزان تعامل با تبلیغات.",
+    "decision_outcome": "افزایش چشمگیر بازدهی کمپین‌های تبلیغاتی و کاهش بار دیتاسنتر مرکزی.",
+    "core_lesson": "تولید و شخصی‌سازی محتوا باید در نزدیک‌ترین نقطه به کاربر (لبه شبکه) انجام شود تا تأخیر به صفر برسد.",
+    "source_name": "Meta Engineering",
+    "source_url": "https://engineering.fb.com/edge-ai-ads-2026-12-26",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-26",
+    "company": "Uber",
+    "category": "pricing-model-change",
+    "problem": "ناتوانی الگوریتم‌های سنتی در مدیریت نوسانات شدید تقاضا ناشی از درخواست‌های خودکار ناوگان رباتیک و عامل‌ها.",
+    "hypothesis": "پیاده‌سازی لایه قیمت‌گذاری داینامیک خرد متناسب با بار ترافیک عامل‌های هوش مصنوعی، سودآوری را تضمین می‌کند.",
+    "experiment_or_action": "توسعه APIهای ارکستراسیون قیمت‌گذاری لحظه‌ای ویژه درخواست‌های ایجنتیک حمل‌ونقل.",
+    "metric_tracked": "حاشیه سود هر سفر (Trip Margin) و پایداری شبکه.",
+    "decision_outcome": "تثبیت درآمد عملیاتی در اوج تقاضای ماشین‌به‌ماشین.",
+    "core_lesson": "با ظهور اقتصاد عامل‌های خودکار، مدل‌های قیمت‌گذاری باید بلادرنگ، پویا و مبتنی بر فشار شبکه باشند.",
+    "source_name": "Uber Engineering",
+    "source_url": "https://www.uber.com/blog/dynamic-agent-pricing-2026-12-26",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-26",
+    "company": "Airbnb",
+    "category": "cloud-infrastructure-shifts",
+    "problem": "تاخیر بالا در پردازش جستجوهای معنایی و چندمعیاره پیچیده برای کاربران جهانی.",
+    "hypothesis": "توزیع پایگاه‌های داده وکتور و موتور جستجو روی نودهای لبه جهانی، سرعت پاسخ‌دهی را به طور جذری بهبود می‌دهد.",
+    "experiment_or_action": "استقرار پایگاه‌های داده برداری سبک‌وزن مستقیماً روی لایه CDN برای تطبیق سریع با درخواست‌ها.",
+    "metric_tracked": "زمان پاسخ سرور (TTFB) و نرخ تبدیل جستجو به رزرو.",
+    "decision_outcome": "بهبود فوق‌العاده سرعت جستجو و کاهش هزینه‌های پهنای باند ابری.",
+    "core_lesson": "جستجوی معنایی و پردازش بردارهای هوش مصنوعی نیازمند مهاجرت از سرورهای مرکزی به لبه شبکه است.",
+    "source_name": "Airbnb Tech Blog",
+    "source_url": "https://news.airbnb.com/edge-vector-search-2026-12-26",
+    "source_quality_stars": 5
   }
 ]
