@@ -6120,5 +6120,19 @@
     "source_name": "Stripe Engineering",
     "source_url": "https://stripe.com/blog/agent-micro-settlements-2026-12-27",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-28",
+    "company": "Shopify",
+    "category": "cloud-infrastructure-shifts",
+    "problem": "تاخیر شبکه و بار پردازشی شدید روی سرورهای مرکزی برای تحلیل بلادرنگ کاتالوگ‌های عظیم محصولات و ارایه پیشنهادهای خرید پویا.",
+    "hypothesis": "انتقال لایه هوش مصنوعی کاتالوگ و موتورهای پیشنهاددهنده به لبه شبکه (Edge CDN) باعث حذف تاخیر و جهش نرخ تبدیل فروشگاه‌ها می‌شود.",
+    "experiment_or_action": "استقرار مدل‌های سبک‌وزن پردازش زبان طبیعی و تطبیق کاتالوگ روی نودهای لبه ابری سراسر جهان برای پاسخگویی آنی به خریداران.",
+    "metric_tracked": "زمان پاسخ سرور (TTFB) و نرخ ریزش سبد خرید (Cart Abandonment Rate).",
+    "decision_outcome": "کاهش چشمگیر تأخیر پاسخ‌دهی به زیر ۱۰ میلی‌ثانیه و افزایش قابل توجه نرخ تبدیل در فروشگاه‌های سازگار.",
+    "core_lesson": "کسب‌وکارهای آنلاین بزرگ باید پردازش‌های سنگین هوش مصنوعی را از دیتاسنترهای مرکزی دور کرده و مستقیماً روی لایه لبه مستقر کنند تا سرعت تعامل با مشتری به بالاترین حد برسد.",
+    "source_name": "Shopify Engineering & Enterprise Blog",
+    "source_url": "https://www.shopify.com/enterprise/edge-ai-catalog-2026-12-28",
+    "source_quality_stars": 5
   }
 ]
