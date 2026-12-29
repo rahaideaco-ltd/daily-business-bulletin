@@ -6134,5 +6134,47 @@
     "source_name": "Shopify Engineering & Enterprise Blog",
     "source_url": "https://www.shopify.com/enterprise/edge-ai-catalog-2026-12-28",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-29",
+    "company": "Meta",
+    "category": "cloud-infrastructure-shifts",
+    "problem": "تاخیر زیاد در تولید محتوای تبلیغاتی پویا و شخصی‌سازی‌شده برای میلیاردها کاربر همزمان.",
+    "hypothesis": "انتقال موتورهای هوش مصنوعی مولد به نودهای لبه شبکه (Edge CDN) تاخیر پاسخ‌دهی را حذف و تعامل کاربران را به شدت افزایش می‌دهد.",
+    "experiment_or_action": "استقرار مدل‌های سبک‌وزن تولید تبلیغات مولد مستقیماً بر روی لایه لبه ابری سراسر جهان.",
+    "metric_tracked": "زمان پاسخ سرور (TTFB) و نرخ کلیک روی تبلیغات (CTR).",
+    "decision_outcome": "بهبود فوق‌العاده سرعت بارگذاری تبلیغات مولد و افزایش راندمان کمپین‌ها.",
+    "core_lesson": "انتقال پردازش هوش مصنوعی مولد به لبه شبکه، کلید اصلی مقیاس‌پذیری تبلیغات شخصی‌سازی‌شده بلادرنگ است.",
+    "source_name": "Meta Engineering",
+    "source_url": "https://engineering.fb.com/edge-gen-ads-2026-12-29",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-29",
+    "company": "Stripe",
+    "category": "pricing-model-change",
+    "problem": "ناتوانی سیستم‌های صورت‌حساب سنتی در مدیریت پرداخت‌های خرد و فرکانس بالای عامل‌های نرم‌افزاری خودمختار.",
+    "hypothesis": "پیاده‌سازی مدل کارمزد پویا بر اساس حجم تراکنش‌های ماشین‌به‌ماشین با تسویه آنی، بازار پرداخت‌های ایجنتیک را تسخیر می‌کند.",
+    "experiment_or_action": "معرفی زیرساخت تسویه بلادرنگ و صورت‌حساب‌نویسی خرد ویژه تراکنش‌های خودکار نرم‌افزارها.",
+    "metric_tracked": "حجم کل پرداختی (TPV) عامل‌ها و پایداری سیستم تسویه.",
+    "decision_outcome": "رشد چشمگیر تراکنش‌های خودکار و تثبیت جایگاه به عنوان استاندارد پرداخت ماشین‌ها.",
+    "core_lesson": "درگاه‌های پرداخت آینده باید ساختار خود را با اقتصاد ایجنتیک و تراکنش‌های میلی‌ثانیه‌ای ماشین‌ها تطبیق دهند.",
+    "source_name": "Stripe Engineering",
+    "source_url": "https://stripe.com/blog/agent-billing-scaling-2026-12-29",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-29",
+    "company": "OpenAI",
+    "category": "ai-integration",
+    "problem": "پیچیدگی فزاینده ارکستراسیون تسک‌های چندمرحله‌ای برای ایجنت‌های سازمانی و عدم شفافیت هزینه برای مدیران.",
+    "hypothesis": "ارائه فریم‌ورک‌های ارکستراسیون خودکار همراه با تضمین SLA اجرایی، اعتماد سازمانی را برای پذیرش ایجنت‌ها جلب می‌کند.",
+    "experiment_or_action": "عرضه ابزارهای مدیریت و ارکستراسیون پیشرفته ویژه تسک‌های خودکار سازمانی.",
+    "metric_tracked": "نرخ حفظ مشتریان سازمانی (NDR) و میزان رضایت از عملکرد عامل‌ها.",
+    "decision_outcome": "گسترش نفوذ در بخش سازمانی و استقرار گسترده عامل‌های هوش مصنوعی.",
+    "core_lesson": "فروش هوش مصنوعی به سازمان‌ها نیازمند گذر از ابهام توکن به سمت تضمین قطعی کیفیت و نتیجه تسک است.",
+    "source_name": "OpenAI Research & Pricing Blog",
+    "source_url": "https://openai.com/index/enterprise-agent-orchestration-2026-12-29",
+    "source_quality_stars": 5
   }
 ]
