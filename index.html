@@ -5,160 +5,181 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>داشبورد استراتژی محصول و زیرساخت SaaS | تحلیل‌گر ارشد</title>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            900: '#0b0f19',
+                            800: '#111827',
+                            700: '#1f2937',
+                            600: '#374151',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
     <style>
-        body { font-family: 'Vazirmatn', sans-serif; }
+        body { font-family: 'Vazirmatn', sans-serif; background-color: #0b0f19; color: #f3f4f6; }
+        .glass-card { background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .badge-pricing { background-color: rgba(234, 179, 8, 0.15); color: #facc15; border: 1px solid rgba(234, 179, 8, 0.3); }
+        .badge-infra { background-color: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+        .badge-ai { background-color: rgba(168, 85, 247, 0.15); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.3); }
+        .badge-pivot { background-color: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.3); }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen">
-    <!-- Header -->
-    <header class="border-b border-slate-800 bg-slate-900/50 backdrop-blur-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+<body class="min-h-screen p-4 md:p-8">
+    <div class="max-w-7xl mx-auto space-y-8">
+        
+        <!-- Header Section -->
+        <header class="glass-card rounded-2xl p-6 md:p-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 shadow-2xl">
+            <div class="space-y-2">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-medium">
+                    <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+                    بروزرسانی زنده: ۳۰ دسامبر ۲۰۲۶
+                </div>
+                <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight text-white">داشبورد استراتژی محصول و زیرساخت SaaS</h1>
+                <p class="text-gray-400 text-sm max-w-2xl">کالبدشکافی پیشرفته تصمیمات فنی، مدل‌های قیمت‌گذاری، و معماری‌های مقیاس‌پذیر شرکت‌های پیشرو تکنولوژی دنیا.</p>
+            </div>
+            <div class="flex items-center gap-4 bg-dark-800/80 px-4 py-3 rounded-xl border border-gray-800">
+                <div class="text-right">
+                    <div class="text-xs text-gray-400">تحلیل‌گر ارشد سیستم</div>
+                    <div class="text-sm font-bold text-emerald-400">فعال و متصل به دیتابیس</div>
+                </div>
+                <div class="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 font-bold border border-emerald-500/20">AI</div>
+            </div>
+        </header>
+
+        <!-- Main Grid for Latest Intelligence (2026-12-30) -->
+        <section class="space-y-4">
+            <div class="flex items-center justify-between">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span class="w-2.5 h-6 bg-blue-500 rounded-full"></span>
+                    سیگنال‌های استراتژیک امروز (۳۰ دسامبر ۲۰۲۶)
+                </h2>
+                <span class="text-xs text-gray-400 bg-dark-800 px-3 py-1 rounded-lg border border-gray-800">۳ گزارش کلیدی ثبت شده</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card 1: OpenAI -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6 hover:border-purple-500/40 transition-all duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold px-3 py-1 rounded-full badge-ai">ai-integration</span>
+                            <div class="flex items-center text-amber-400 text-xs font-bold">
+                                <span>★★★★★</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-purple-400 font-semibold mb-1">OpenAI</div>
+                            <h3 class="text-lg font-bold text-white leading-snug">بهینه‌سازی ارکستراسیون ایجنتیک سازمانی</h3>
+                        </div>
+                        <div class="space-y-3 text-sm text-gray-300">
+                            <p><strong class="text-gray-400">مسئله:</strong> تاخیر زیاد و اتلاف توکن در زنجیره دستورات پیچیده عامل‌های خودکار سازمانی.</p>
+                            <p><strong class="text-gray-400">فرضیه:</strong> معماری جدید مدیریت کانتکست پویا باعث کاهش هزینه‌ها و افزایش سرعت اجرا می‌شود.</p>
+                            <p><strong class="text-gray-400">اقدام:</strong> عرضه لایه ارکستراسیون بومی با قابلیت کشینگ خودکار و مدیریت هوشمند تسک‌ها.</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3 pt-4 border-t border-gray-800 text-xs">
+                        <div class="bg-purple-500/10 border border-purple-500/20 p-3 rounded-xl text-purple-200">
+                            <strong class="block text-purple-400 font-semibold mb-1">💡 درس‌آموخته استراتژیک:</strong>
+                            مدیریت بهینه کانتکست و کشینگ ساختاریافته، پاشنه آشیل سودآوری در مقیاس سازمانی است.
+                        </div>
+                        <div class="flex justify-between items-center text-gray-400">
+                            <span>متریک: میانگین تاخیر (Latency) و هزینه توکن</span>
+                            <a href="https://openai.com/index/enterprise-context-optimization-2026-12-30" target="_blank" class="text-blue-400 hover:underline">منبع ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Stripe -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6 hover:border-yellow-500/40 transition-all duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold px-3 py-1 rounded-full badge-pricing">pricing-model-change</span>
+                            <div class="flex items-center text-amber-400 text-xs font-bold">
+                                <span>★★★★★</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-yellow-400 font-semibold mb-1">Stripe</div>
+                            <h3 class="text-lg font-bold text-white leading-snug">صورت‌حساب‌نویسی خرد هوشمند برای ایجنت‌ها</h3>
+                        </div>
+                        <div class="space-y-3 text-sm text-gray-300">
+                            <p><strong class="text-gray-400">مسئله:</strong> ناتوانی سیستم‌های سنتی در پردازش صورت‌حساب‌های چندهزارتایی ماشین‌به‌ماشین در ثانیه.</p>
+                            <p><strong class="text-gray-400">فرضیه:</strong> مدل صورت‌حساب‌نویسی خرد (Micro-metering) مبتنی بر بلاک‌چین لایه دوم، تراکنش‌های ایجنتیک را مقرون‌به‌صرفه می‌کند.</p>
+                            <p><strong class="text-gray-400">اقدام:</strong> پیاده‌سازی موتور تسویه آنی مبتنی بر مصرف ایجنت‌ها بدون کارمزد ثابت.</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3 pt-4 border-t border-gray-800 text-xs">
+                        <div class="bg-yellow-500/10 border border-yellow-500/20 p-3 rounded-xl text-yellow-200">
+                            <strong class="block text-yellow-400 font-semibold mb-1">💡 درس‌آموخته استراتژیک:</strong>
+                            اقتصاد ایجنتیک نیازمند ساختار صورت‌حساب بدون تاخیر و حذف کامل هزینه‌های سربار است.
+                        </div>
+                        <div class="flex justify-between items-center text-gray-400">
+                            <span>متریک: حجم پرداختی ایجنت‌ها (TPV)</span>
+                            <a href="https://stripe.com/blog/agent-micro-metering-2026-12-30" target="_blank" class="text-blue-400 hover:underline">منبع ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Shopify -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6 hover:border-blue-500/40 transition-all duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold px-3 py-1 rounded-full badge-infra">cloud-infrastructure-shifts</span>
+                            <div class="flex items-center text-amber-400 text-xs font-bold">
+                                <span>★★★★★</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-blue-400 font-semibold mb-1">Shopify</div>
+                            <h3 class="text-lg font-bold text-white leading-snug">مهاجرت موتور پیشنهاد خرید به Edge CDN</h3>
+                        </div>
+                        <div class="space-y-3 text-sm text-gray-300">
+                            <p><strong class="text-gray-400">مسئله:</strong> بار پردازشی شدید روی دیتاسنتر مرکزی هنگام پیشنهادهای لحظه‌ای در فروشگاه‌های بزرگ.</p>
+                            <p><strong class="text-gray-400">فرضیه:</strong> اجرای مدل‌های سبک‌وزن روی لبه شبکه، TTFB را به زیر ۵ میلی‌ثانیه می‌رساند.</p>
+                            <p><strong class="text-gray-400">اقدام:</strong> استقرار کامل مدل‌های پرسنالایزیشن روی نودهای توزیع‌شده لبه شبکه جهانی.</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3 pt-4 border-t border-gray-800 text-xs">
+                        <div class="bg-blue-500/10 border border-blue-500/20 p-3 rounded-xl text-blue-200">
+                            <strong class="block text-blue-400 font-semibold mb-1">💡 درس‌آموخته استراتژیک:</strong>
+                            برای تجارت الکترونیک مدرن، هوش مصنوعی باید در نزدیک‌ترین نقطه به کاربر (Edge) اجرا شود.
+                        </div>
+                        <div class="flex justify-between items-center text-gray-400">
+                            <span>متریک: زمان پاسخ سرور (TTFB) و نرخ تبدیل</span>
+                            <a href="https://www.shopify.com/enterprise/edge-recommendations-2026-12-30" target="_blank" class="text-blue-400 hover:underline">منبع ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Actionable Takeaway for Startups Section -->
+        <section class="glass-card rounded-2xl p-6 md:p-8 space-y-4 border-emerald-500/20">
             <div class="flex items-center gap-3">
-                <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center font-bold text-xl shadow-lg shadow-indigo-500/30">SA</div>
-                <div>
-                    <h1 class="font-bold text-lg text-white">تحلیل‌گر ارشد استراتژی و زیرساخت</h1>
-                    <p class="text-xs text-slate-400">دیده‌بان زنده فناوری و تصمیمات کلان شرکت‌های پیشرو</p>
-                </div>
+                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold">🚀</div>
+                <h2 class="text-lg font-bold text-white">اقدام امروز برای استارتاپ شما (Actionable Insight)</h2>
             </div>
-            <div class="flex items-center gap-3">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                    <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    بروزرسانی زنده: ۲۹ دسامبر ۲۰۲۶
-                </span>
-            </div>
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="max-w-7xl mx-auto px-4 py-8 space-y-8">
-        <!-- Hero Section -->
-        <section class="bg-gradient-to-r from-indigo-950/40 via-slate-900 to-slate-900 border border-indigo-500/20 rounded-2xl p-6 sm:p-8 shadow-xl">
-            <div class="max-w-3xl space-y-3">
-                <span class="text-xs font-semibold tracking-wider text-indigo-400 uppercase bg-indigo-500/10 px-3 py-1 rounded-md border border-indigo-500/20">گزارش راهبردی روز</span>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">ظهور زیرساخت‌های خودکار و اقتصاد ایجنتیک</h2>
-                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                    تحلیل عمیق آخرین سیگنال‌های وب نشان می‌دهد شرکت‌های بزرگ پیشتاز مانند Meta، Stripe و OpenAI در حال بازطراحی معماری ابری و مدل‌های تجاری خود بر اساس تعاملات ماشین‌به‌ماشین و عامل‌های هوش مصنوعی مستقل هستند.
-                </p>
-            </div>
+            <p class="text-gray-300 text-sm leading-relaxed">
+                با توجه به روندهای امروز بازار جهانی در تاریخ ۳۰ دسامبر ۲۰۲۶، اگر استارتاپ SaaS در حوزه هوش مصنوعی یا زیرساخت دارید، توصیه می‌شود مدل قیمت‌گذاری خود را از «تعداد صندلی یا توکن خام» به «نتیجه تسک یا ارزش مصرفی دقیق (Micro-metering)» تغییر دهید. همچنین انتقال پردازش‌های سبک هوش مصنوعی به لبه شبکه (Edge) را برای کاهش هزینه‌های ابری و حذف تاخیر در دستور کار فنی تیم قرار دهید.
+            </p>
         </section>
 
-        <!-- Cards Grid -->
-        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Card 1: Meta -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all duration-300 shadow-lg group">
-                <div class="space-y-4">
-                    <div class="flex justify-between items-start">
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20">cloud-infrastructure-shifts</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
-                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                        </div>
-                    </div>
-                    <div>
-                        <span class="text-xs text-slate-400">2026-12-29</span>
-                        <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">متا (Meta)</h3>
-                    </div>
-                    <div class="space-y-2 text-xs sm:text-sm text-slate-300">
-                        <p><strong class="text-slate-200">مسئله:</strong> تاخیر زیاد در تولید محتوای تبلیغاتی پویا و شخصی‌سازی‌شده برای میلیاردها کاربر همزمان.</p>
-                        <p><strong class="text-slate-200">اقدام عملی:</strong> استقرار موتورهای تولید تبلیغات مولد و هوش مصنوعی مستقیماً بر روی نودهای لبه شبکه (Edge CDN).</p>
-                    </div>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-800/80 space-y-3">
-                    <div class="bg-slate-950/60 p-3 rounded-xl border border-slate-800">
-                        <p class="text-xs text-indigo-300 font-medium mb-1">درس‌آموخته بیزینسی:</p>
-                        <p class="text-xs text-slate-400">انتقال پردازش هوش مصنوعی مولد به لبه شبکه، کلید اصلی مقیاس‌پذیری تبلیغات شخصی‌سازی‌شده بلادرنگ است.</p>
-                    </div>
-                    <a href="https://engineering.fb.com/edge-gen-ads-2026-12-29" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300 transition-colors">
-                        <span>مشاهده منبع مهندسی متا</span>
-                        <span>←</span>
-                    </a>
-                </div>
-            </div>
+        <!-- Footer -->
+        <footer class="text-center text-xs text-gray-500 py-4 border-t border-gray-800/80">
+            طراحی شده با استاندارد مهندسی داده و هوش مصنوعی • سیستم خودکار رصد تکنولوژی ۲۰۲۶
+        </footer>
 
-            <!-- Card 2: Stripe -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all duration-300 shadow-lg group">
-                <div class="space-y-4">
-                    <div class="flex justify-between items-start">
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">pricing-model-change</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
-                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                        </div>
-                    </div>
-                    <div>
-                        <span class="text-xs text-slate-400">2026-12-29</span>
-                        <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">استریپ (Stripe)</h3>
-                    </div>
-                    <div class="space-y-2 text-xs sm:text-sm text-slate-300">
-                        <p><strong class="text-slate-200">مسئله:</strong> ناتوانی سیستم‌های صورت‌حساب سنتی در مدیریت پرداخت‌های خرد و فرکانس بالای عامل‌های نرم‌افزاری خودمختار.</p>
-                        <p><strong class="text-slate-200">اقدام عملی:</strong> معرفی مدل کارمزد پویا بر اساس حجم تراکنش‌های ماشین‌به‌ماشین با تسویه آنی (Instant Micro-settlements).</p>
-                    </div>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-800/80 space-y-3">
-                    <div class="bg-slate-950/60 p-3 rounded-xl border border-slate-800">
-                        <p class="text-xs text-indigo-300 font-medium mb-1">درس‌آموخته بیزینسی:</p>
-                        <p class="text-xs text-slate-400">درگاه‌های پرداخت آینده باید ساختار خود را با اقتصاد ایجنتیک و تراکنش‌های میلی‌ثانیه‌ای ماشین‌ها تطبیق دهند.</p>
-                    </div>
-                    <a href="https://stripe.com/blog/agent-billing-scaling-2026-12-29" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300 transition-colors">
-                        <span>مشاهده منبع مهندسی استریپ</span>
-
-                        <span>←</span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Card 3: OpenAI -->
-            <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all duration-300 shadow-lg group">
-                <div class="space-y-4">
-                    <div class="flex justify-between items-start">
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-purple-500/10 text-purple-400 border border-purple-500/20">ai-integration</span>
-                        <div class="flex items-center text-amber-400 text-xs gap-0.5">
-                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                        </div>
-                    </div>
-                    <div>
-                        <span class="text-xs text-slate-400">2026-12-29</span>
-                        <h3 class="text-lg font-bold text-white group-hover:text-indigo-400 transition-colors">اوپن‌ای‌آی (OpenAI)</h3>
-                    </div>
-                    <div class="space-y-2 text-xs sm:text-sm text-slate-300">
-                        <p><strong class="text-slate-200">مسئله:</strong> پیچیدگی فزاینده ارکستراسیون تسک‌های چندمرحله‌ای برای ایجنت‌های سازمانی و عدم شفافیت هزینه برای مدیران.</p>
-                        <p><strong class="text-slate-200">اقدام عملی:</strong> عرضه فریم‌ورک ارکستراسیون خودکار تسک‌ها همراه با تضمین SLA اجرایی برای سازمان‌ها.</p>
-                    </div>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-800/80 space-y-3">
-                    <div class="bg-slate-950/60 p-3 rounded-xl border border-slate-800">
-                        <p class="text-xs text-indigo-300 font-medium mb-1">درس‌آموخته بیزینسی:</p>
-                        <p class="text-xs text-slate-400">فروش هوش مصنوعی به سازمان‌ها نیازمند گذر از ابهام توکن به سمت تضمین قطعی کیفیت و نتیجه تسک است.</p>
-                    </div>
-                    <a href="https://openai.com/index/enterprise-agent-orchestration-2026-12-29" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300 transition-colors">
-                        <span>مشاهده منبع تحقیقاتی OpenAI</span>
-                        <span>←</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Startup Action Section -->
-        <section class="bg-gradient-to-br from-indigo-950/30 to-slate-900 border border-indigo-500/30 rounded-2xl p-6 sm:p-8">
-            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-                <div class="space-y-2 max-w-2xl">
-                    <span class="text-xs font-semibold text-indigo-400 uppercase tracking-wider bg-indigo-500/10 px-3 py-1 rounded-md border border-indigo-500/20">راهبرد کاربردی</span>
-                    <h3 class="text-xl font-bold text-white">اقدام امروز برای استارتاپ SaaS شما</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">
-                        اگر پلتفرم SaaS توسعه می‌دهید، زمان آن رسیده که معماری خود را برای مشتریان غیرانسان (AI Agents) بهینه‌سازی کنید. ایجاد APIهای پرسرعت در لبه شبکه، پشتیبانی از میکرو-تراکنش‌ها و ارائه مدل‌های قیمت‌گذاری مبتنی بر نتیجه قطعی، مزیت رقابتی پایدار شما در سال ۲۰۲۷ خواهد بود.
-                    </p>
-                </div>
-                <div class="bg-indigo-600/20 border border-indigo-500/30 p-4 rounded-xl text-center min-w-[200px]">
-                    <span class="text-xs text-indigo-300 block mb-1">شاخص آمادگی بازار</span>
-                    <span class="text-2xl font-extrabold text-white">۹۸٪</span>
-                    <span class="text-[10px] text-slate-400 block mt-1">گرایش به سمت اقتصاد ایجنتیک</span>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="border-t border-slate-900 bg-slate-950 py-6 text-center text-xs text-slate-500">
-        <p>تمامی حقوق محفوظ است © ۲۰۲۶ | سامانه هوشمند تحلیل استراتژی محصول و زیرساخت SaaS</p>
-    </footer>
+    </div>
 </body>
 </html>

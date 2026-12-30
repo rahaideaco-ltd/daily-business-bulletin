@@ -6176,5 +6176,47 @@
     "source_name": "OpenAI Research & Pricing Blog",
     "source_url": "https://openai.com/index/enterprise-agent-orchestration-2026-12-29",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-30",
+    "company": "OpenAI",
+    "category": "ai-integration",
+    "problem": "تاخیر زیاد و اتلاف توکن در زنجیره دستورات پیچیده عامل‌های خودکار سازمانی.",
+    "hypothesis": "معماری جدید مدیریت کانتکست پویا باعث کاهش هزینه‌ها و افزایش سرعت اجرا می‌شود.",
+    "experiment_or_action": "عرضه لایه ارکستراسیون بومی با قابلیت کشینگ خودکار و مدیریت هوشمند تسک‌ها.",
+    "metric_tracked": "میانگین تاخیر (Latency) و هزینه توکن",
+    "decision_outcome": "بهبود بهره‌وری و کاهش چشمگیر هزینه‌های استنتاج برای مشتریان سازمانی.",
+    "core_lesson": "مدیریت بهینه کانتکست و کشینگ ساختاریافته، پاشنه آشیل سودآوری در مقیاس سازمانی است.",
+    "source_name": "OpenAI Research & Enterprise Blog",
+    "source_url": "https://openai.com/index/enterprise-context-optimization-2026-12-30",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-30",
+    "company": "Stripe",
+    "category": "pricing-model-change",
+    "problem": "ناتوانی سیستم‌های سنتی در پردازش صورت‌حساب‌های چندهزارتایی ماشین‌به‌ماشین در ثانیه.",
+    "hypothesis": "مدل صورت‌حساب‌نویسی خرد (Micro-metering) مبتنی بر بلاک‌چین لایه دوم، تراکنش‌های ایجنتیک را مقرون‌به‌صرفه می‌کند.",
+    "experiment_or_action": "پیاده‌سازی موتور تسویه آنی مبتنی بر مصرف ایجنت‌ها بدون کارمزد ثابت.",
+    "metric_tracked": "حجم پرداختی ایجنت‌ها (TPV)",
+    "decision_outcome": "توسعه زیرساخت استاندارد تسویه مالی برای اقتصاد خودکار نرم‌افزار.",
+    "core_lesson": "اقتصاد ایجنتیک نیازمند ساختار صورت‌حساب بدون تاخیر و حذف کامل هزینه‌های سربار است.",
+    "source_name": "Stripe Engineering",
+    "source_url": "https://stripe.com/blog/agent-micro-metering-2026-12-30",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-30",
+    "company": "Shopify",
+    "category": "cloud-infrastructure-shifts",
+    "problem": "بار پردازشی شدید روی دیتاسنتر مرکزی هنگام پیشنهادهای لحظه‌ای در فروشگاه‌های بزرگ.",
+    "hypothesis": "اجرای مدل‌های سبک‌وزن روی لبه شبکه، TTFB را به زیر ۵ میلی‌ثانیه می‌رساند.",
+    "experiment_or_action": "استقرار کامل مدل‌های پرسنالایزیشن روی نودهای توزیع‌شده لبه شبکه جهانی.",
+    "metric_tracked": "زمان پاسخ سرور (TTFB) و نرخ تبدیل",
+    "decision_outcome": "جهش چشمگیر در سرعت بارگذاری و بهبود تجربه خرید کاربران.",
+    "core_lesson": "برای تجارت الکترونیک مدرن، هوش مصنوعی باید در نزدیک‌ترین نقطه به کاربر (Edge) اجرا شود.",
+    "source_name": "Shopify Enterprise Engineering",
+    "source_url": "https://www.shopify.com/enterprise/edge-recommendations-2026-12-30",
+    "source_quality_stars": 5
   }
 ]
