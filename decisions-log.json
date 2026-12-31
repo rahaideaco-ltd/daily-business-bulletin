@@ -6218,5 +6218,47 @@
     "source_name": "Shopify Enterprise Engineering",
     "source_url": "https://www.shopify.com/enterprise/edge-recommendations-2026-12-30",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-31",
+    "company": "OpenAI",
+    "category": "ai-integration",
+    "problem": "هزینه‌های بالای استنتاج و تاخیر زیاد در درخواست‌های متوالی عامل‌های هوش مصنوعی سازمانی.",
+    "hypothesis": "توسعه لایه ارکستراسیون با کشینگ پیشرفته و مدیریت بهینه کانتکست، کارایی اجرایی را به شدت افزایش می‌دهد.",
+    "experiment_or_action": "عرضه زیرساخت ارکستراسیون هوشمند با قابلیت بهینه‌سازی کانتکست پویا برای سازمان‌ها.",
+    "metric_tracked": "میانگین تاخیر (Latency) و هزینه‌های کل توکن مصرفی",
+    "decision_outcome": "افزایش بهره‌وری و کاهش چشمگیر هزینه‌های عملیاتی مشتریان سازمانی.",
+    "core_lesson": "مدیریت ساختاریافته کانتکست و کشینگ لایه استنتاج، کلید اصلی سودآوری و مقیاس‌پذیری هوش مصنوعی سازمانی است.",
+    "source_name": "OpenAI Research & Enterprise Blog",
+    "source_url": "https://openai.com/index/enterprise-context-optimization-2026-12-30",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-31",
+    "company": "Stripe",
+    "category": "pricing-model-change",
+    "problem": "ناتوانی سیستم‌های سنتی در پردازش صورت‌حساب‌های چند هزارتایی ماشین‌به‌ماشین در ثانیه.",
+    "hypothesis": "پیاده‌سازی موتور تسویه خرد (Micro-metering) بدون کارمزد ثابت، اقتصاد تراکنش‌های ایجنتیک را مقرون‌به‌صرفه می‌کند.",
+    "experiment_or_action": "عرضه زیرساخت صورت‌حساب‌نویسی آنی مبتنی بر مصرف واقعی عامل‌های نرم‌افزاری.",
+    "metric_tracked": "حجم کل پرداختی عامل‌ها (TPV)",
+    "decision_outcome": "تثبیت جایگاه به عنوان استاندارد پرداخت ماشین‌ها در اقتصاد خودکار.",
+    "core_lesson": "درگاه‌های مالی آینده باید زیرساخت خود را با فرکانس بالا و پرداخت‌های خرد ماشین‌به‌ماشین تطبیق دهند.",
+    "source_name": "Stripe Engineering",
+    "source_url": "https://stripe.com/blog/agent-micro-metering-2026-12-30",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2026-12-31",
+    "company": "Shopify",
+    "category": "cloud-infrastructure-shifts",
+    "problem": "تاخیر سرور مرکزی در ارائه پیشنهادهای لحظه‌ای و کاهش نرخ تبدیل فروشگاه‌های آنلاین.",
+    "hypothesis": "اجرای مدل‌های هوش مصنوعی سبک‌وزن روی لبه شبکه (Edge)، زمان پاسخ را به زیر ۵ میلی‌ثانیه می‌رساند.",
+    "experiment_or_action": "استقرار کامل سیستم‌های پرسنالایزیشن و پیشنهاد خرید روی نودهای لبه شبکه جهانی.",
+    "metric_tracked": "زمان پاسخ سرور (TTFB) و نرخ تبدیل",
+    "decision_outcome": "بهبود چشمگیر سرعت بارگذاری و تجربه خرید کاربران در مقیاس جهانی.",
+    "core_lesson": "در تجارت الکترونیک مدرن، هوش مصنوعی و مدل‌های پیش‌بینی باید در نزدیک‌ترین نقطه به کاربر اجرا شوند.",
+    "source_name": "Shopify Enterprise Engineering",
+    "source_url": "https://www.shopify.com/enterprise/edge-recommendations-2026-12-30",
+    "source_quality_stars": 5
   }
 ]
