@@ -6260,5 +6260,47 @@
     "source_name": "Shopify Enterprise Engineering",
     "source_url": "https://www.shopify.com/enterprise/edge-recommendations-2026-12-30",
     "source_quality_stars": 5
+  },
+  {
+    "date": "2027-01-01",
+    "company": "Stripe",
+    "category": "pricing-model-change",
+    "problem": "ناتوانی سیستم‌های تسویه سنتی در مدیریت حجم بالای تراکنش‌های خودکار ایجنتیک و پرداخت‌های خرد ماشین‌به‌ماشین.",
+    "hypothesis": "حذف کارمزدهای ثابت و ارائه موتور پرداخت بدون تاخیر، اقتصاد عامل‌های هوش مصنوعی را مقیاس‌پذیر می‌کند.",
+    "experiment_or_action": "توسعه و استقرار پلتفرم صورت‌حساب خرد (Micro-metering) مبتنی بر مصرف واقعی ایجنت‌ها.",
+    "metric_tracked": "حجم کل پرداختی عامل‌ها (TPV)",
+    "decision_outcome": "تثبیت جایگاه به عنوان استاندارد پرداخت ماشین‌ها در اقتصاد خودکار نرم‌افزار.",
+    "core_lesson": "اقتصاد ایجنتیک نیازمند زیرساخت پرداخت بدون اصطکاک، بلادرنگ و بدون هزینه‌های سربار ثابت است.",
+    "source_name": "Stripe Engineering",
+    "source_url": "https://stripe.com/blog/autonomous-agent-settlement-2027",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2027-01-01",
+    "company": "Shopify",
+    "category": "cloud-infrastructure-shifts",
+    "problem": "بار ترافیکی شدید و تاخیر بالا در سرور مرکزی هنگام اجرای مدل‌های پیشنهاد خرید لحظه‌ای در ایام اوج خرید.",
+    "hypothesis": "انتقال پردازش هوش مصنوعی به لبه شبکه (Edge) می‌تواند زمان پاسخ را به شدت کاهش داده و نرخ تبدیل را بالا ببرد.",
+    "experiment_or_action": "استقرار موتورهای پرسنالایزیشن روی نودهای توزیع‌شده Edge CDN در سراسر جهان.",
+    "metric_tracked": "زمان پاسخ سرور (TTFB) و نرخ تبدیل فروشگاه‌ها",
+    "decision_outcome": "بهبود چشمگیر سرعت بارگذاری و ارتقای تجربه خرید جهانی کاربران.",
+    "core_lesson": "در مقیاس بالا، اجرای منطق هوش مصنوعی در نزدیک‌ترین نقطه به کاربر نهایی یک ضرورت رقابتی است.",
+    "source_name": "Shopify Enterprise Engineering",
+    "source_url": "https://www.shopify.com/enterprise/edge-ai-architecture-2027",
+    "source_quality_stars": 5
+  },
+  {
+    "date": "2027-01-01",
+    "company": "OpenAI",
+    "category": "ai-integration",
+    "problem": "هزینه‌های سرسام‌آور استنتاج و مدیریت کانتکست در درخواست‌های پیچیده چندمرحله‌ای عامل‌های سازمانی.",
+    "hypothesis": "پیاده‌سازی مکانیزم‌های کشینگ پیشرفته و ارکستراسیون پویا، بار پردازشی و هزینه‌ها را به صورت چشمگیری کاهش می‌دهد.",
+    "experiment_or_action": "عرضه لایه ارکستراسیون هوشمند با قابلیت بهینه‌سازی و مدیریت خودکار کانتکست برای مشتریان سازمانی.",
+    "metric_tracked": "میانگین تاخیر (Latency) و هزینه‌های کل توکن مصرفی سازمان‌ها",
+    "decision_outcome": "افزایش بهره‌وری و کاهش چشمگیر هزینه‌های عملیاتی مشتریان سازمانی در مقیاس وسیع.",
+    "core_lesson": "مدیریت بهینه حافظه و کشینگ لایه استنتاج، کلید اصلی سودآوری سرویس‌های هوش مصنوعی است.",
+    "source_name": "OpenAI Research & Enterprise Blog",
+    "source_url": "https://openai.com/index/enterprise-context-management-2027",
+    "source_quality_stars": 5
   }
 ]
